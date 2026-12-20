@@ -1,0 +1,6850 @@
+[
+ {
+  "level": "n4",
+  "id": "1",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "駅で男の人と駅員が話しています。男の人は何番線で電車に乗りますか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "すみません、大阪行きの電車は何番線ですか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "大阪行きは、いつもは三番線ですが、今日は工事のため五番線から出ます。"
+   },
+   {
+    "speaker": 52,
+    "teks": "五番線ですね。ありがとうございます。"
+   },
+   {
+    "speaker": 11,
+    "teks": "階段を上がって、右に行ってください。"
+   },
+   {
+    "speaker": 2,
+    "teks": "男の人は何番線で電車に乗りますか。"
+   }
+  ],
+  "pilihan": [
+   "一番線",
+   "三番線",
+   "五番線",
+   "七番線"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Petugas stasiun (speaker 11) mengatakan hari ini karena ada pekerjaan konstruksi, kereta berangkat dari jalur 5 (五番線), bukan jalur 3 seperti biasanya."
+ },
+ {
+  "level": "n4",
+  "id": "2",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "家で母と息子が話しています。息子は何を持って行きますか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "今日は午後から雨が降るそうよ。傘を持って行きなさい。"
+   },
+   {
+    "speaker": 12,
+    "teks": "でも、傘は学校に忘れてしまったんだ。"
+   },
+   {
+    "speaker": 29,
+    "teks": "じゃあ、玄関にある私の青い傘を使っていいわ。"
+   },
+   {
+    "speaker": 12,
+    "teks": "ありがとう。あ、でも自転車に乗るときは、レインコートのほうが便利かな。"
+   },
+   {
+    "speaker": 29,
+    "teks": "そうね。それなら、レインコートを持って行きなさい。"
+   },
+   {
+    "speaker": 2,
+    "teks": "息子は何を持って行きますか。"
+   }
+  ],
+  "pilihan": [
+   "青い傘",
+   "レインコート",
+   "自転車",
+   "学校の傘"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Karena anak naik sepeda, ia memutuskan membawa jas hujan (レインコート) yang lebih praktis, dan ibunya menyetujuinya."
+ },
+ {
+  "level": "n4",
+  "id": "3",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "留守番電話にメッセージが入っています。男の人は、女の人に何をしてほしいと言っていますか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "田中さん、山本です。明日の会議の時間が変わりました。十時ではなく、十一時からになります。部屋は二階の会議室です。資料は私が準備しておきますので、このメッセージを聞いたら、私に電話をください。"
+   },
+   {
+    "speaker": 21,
+    "teks": "男の人は、女の人に何をしてほしいと言っていますか。"
+   }
+  ],
+  "pilihan": [
+   "山本さんに電話をする",
+   "資料を準備する",
+   "十時に会議室へ行く",
+   "会議室を予約する"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Yamamoto meminta agar setelah mendengar pesan, Tanaka menelepon dirinya (私に電話をください). Dokumen akan disiapkan olehnya sendiri."
+ },
+ {
+  "level": "n4",
+  "id": "4",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "レストランで客と店員が話しています。客は何を注文しますか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "ご注文はお決まりですか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "ハンバーグ定食をお願いします。あ、今日はお肉が食べられないんです。"
+   },
+   {
+    "speaker": 14,
+    "teks": "それでは、魚のフライ定食はいかがですか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "じゃあ、それにします。飲み物はコーヒーをお願いします。"
+   },
+   {
+    "speaker": 14,
+    "teks": "はい、かしこまりました。"
+   },
+   {
+    "speaker": 2,
+    "teks": "客は何を注文しますか。"
+   }
+  ],
+  "pilihan": [
+   "ハンバーグ定食とコーヒー",
+   "ハンバーグ定食とお茶",
+   "魚のフライ定食とお茶",
+   "魚のフライ定食とコーヒー"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Pelanggan tidak bisa makan daging sehingga memilih set ikan goreng (魚のフライ定食) dan minuman kopi (コーヒー)."
+ },
+ {
+  "level": "n4",
+  "id": "5",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "病院で女の人と受付の人が話しています。女の人は次に何をしますか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "保険証を見せてください。"
+   },
+   {
+    "speaker": 8,
+    "teks": "はい、これです。"
+   },
+   {
+    "speaker": 14,
+    "teks": "ありがとうございます。この紙に名前と症状を書いて、二階の内科で待ってください。"
+   },
+   {
+    "speaker": 8,
+    "teks": "先に会計をしなくてもいいですか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "はい、会計は診察のあとです。"
+   },
+   {
+    "speaker": 2,
+    "teks": "女の人は次に何をしますか。"
+   }
+  ],
+  "pilihan": [
+   "会計をする",
+   "紙に名前と症状を書く",
+   "二階で待つ",
+   "保険証をもらう"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Urutannya: menulis nama dan gejala di kertas dulu, baru menunggu di lantai 2. Pembayaran dilakukan setelah pemeriksaan."
+ },
+ {
+  "level": "n4",
+  "id": "6",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "駅でアナウンスが流れています。電車はなぜ遅れていますか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "ご利用ありがとうございます。ただいま、強い風の影響で、東京行きの電車は約二十分遅れて運転しております。お急ぎのお客様には、ご迷惑をおかけして申し訳ございません。"
+   },
+   {
+    "speaker": 21,
+    "teks": "電車はなぜ遅れていますか。"
+   }
+  ],
+  "pilihan": [
+   "事故があったから",
+   "雪が降ったから",
+   "強い風が吹いているから",
+   "工事をしているから"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Pengumuman menyebut kereta terlambat sekitar 20 menit karena pengaruh angin kencang (強い風の影響)."
+ },
+ {
+  "level": "n4",
+  "id": "7",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "学校で先生と子どもが話しています。子どもは明日、何を必ず持って来なければなりませんか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "明日は遠足です。お弁当と水筒を持って来てくださいね。"
+   },
+   {
+    "speaker": 3,
+    "teks": "先生、おやつも持って行ってもいいですか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "ええ、三百円までなら大丈夫ですよ。でも、ジュースは持って来ないでください。"
+   },
+   {
+    "speaker": 3,
+    "teks": "わかりました。"
+   },
+   {
+    "speaker": 2,
+    "teks": "子どもは明日、何を必ず持って来なければなりませんか。"
+   }
+  ],
+  "pilihan": [
+   "お弁当と水筒",
+   "お弁当とジュース",
+   "おやつとジュース",
+   "水筒とおやつだけ"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Yang wajib dibawa adalah bekal (お弁当) dan botol minum (水筒). Camilan boleh, jus tidak boleh."
+ },
+ {
+  "level": "n4",
+  "id": "8",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "服の店で女の人と店員が話しています。女の人はどのシャツを買いますか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "このシャツの、もう少し大きいサイズはありますか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "Mサイズは今ありませんが、Lサイズなら赤と白があります。"
+   },
+   {
+    "speaker": 8,
+    "teks": "赤は少し派手ですね。白にします。"
+   },
+   {
+    "speaker": 11,
+    "teks": "ありがとうございます。あちらのレジへどうぞ。"
+   },
+   {
+    "speaker": 21,
+    "teks": "女の人はどのシャツを買いますか。"
+   }
+  ],
+  "pilihan": [
+   "Mサイズの赤",
+   "Lサイズの赤",
+   "Mサイズの白",
+   "Lサイズの白"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Ia butuh ukuran lebih besar (L) dan merasa warna merah terlalu mencolok, jadi memilih L warna putih."
+ },
+ {
+  "level": "n4",
+  "id": "9",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "先生が教室で話しています。学生は明日までに何をしておかなければなりませんか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "みなさん、来週テストがあります。明日までに、教科書の十ページから二十ページまでを読んでおいてください。宿題はありませんが、わからない言葉は辞書で調べておいてくださいね。"
+   },
+   {
+    "speaker": 2,
+    "teks": "学生は明日までに何をしておかなければなりませんか。"
+   }
+  ],
+  "pilihan": [
+   "テストを受ける",
+   "教科書を読んでおく",
+   "宿題を出す",
+   "辞書を買っておく"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Guru meminta murid membaca buku teks halaman 10–20 sampai besok (読んでおいてください). Tes diadakan minggu depan dan tidak ada PR."
+ },
+ {
+  "level": "n4",
+  "id": "10",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "会社で上司と部下が話しています。部下は何をしますか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "田中君、午後の会議の資料はできましたか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "はい、でも、まだコピーしていません。"
+   },
+   {
+    "speaker": 52,
+    "teks": "十部必要だから、会議が始まる前にコピーしておいてください。"
+   },
+   {
+    "speaker": 11,
+    "teks": "わかりました。会議室に置いておけばいいですか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "ええ、お願いします。"
+   },
+   {
+    "speaker": 21,
+    "teks": "部下は何をしますか。"
+   }
+  ],
+  "pilihan": [
+   "資料をコピーして会議室に置く",
+   "資料を作る",
+   "会議の時間を変える",
+   "部長に資料を渡す"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Dokumen sudah jadi, tetapi belum difotokopi. Bawahan akan menyalin 10 rangkap dan menaruhnya di ruang rapat."
+ },
+ {
+  "level": "n4",
+  "id": "11",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "駅で女の人と駅員が話しています。女の人は何を忘れましたか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "どうしましたか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "電車の中に、かばんを忘れてしまったんです。"
+   },
+   {
+    "speaker": 11,
+    "teks": "どんなかばんですか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "黒くて大きいです。中に財布と傘が入っています。"
+   },
+   {
+    "speaker": 11,
+    "teks": "見つかったら、連絡します。電話番号を書いてください。"
+   },
+   {
+    "speaker": 2,
+    "teks": "女の人は何を忘れましたか。"
+   }
+  ],
+  "pilihan": [
+   "財布だけ",
+   "傘だけ",
+   "黒くて大きいかばん",
+   "電話番号の紙"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Ia melupakan tas hitam yang besar di dalam kereta; dompet dan payung ada di dalam tas."
+ },
+ {
+  "level": "n4",
+  "id": "12",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "家で姉と弟が話しています。弟は何時に家を出ますか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "明日、友達と映画に行くんでしょう。何時に出るの。"
+   },
+   {
+    "speaker": 12,
+    "teks": "映画は十時からだから、九時半に出るよ。"
+   },
+   {
+    "speaker": 14,
+    "teks": "駅まで二十分かかるから、九時に出たほうがいいよ。"
+   },
+   {
+    "speaker": 12,
+    "teks": "そうか。じゃあ、そうする。"
+   },
+   {
+    "speaker": 2,
+    "teks": "弟は何時に家を出ますか。"
+   }
+  ],
+  "pilihan": [
+   "九時半",
+   "九時",
+   "十時",
+   "十時半"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Awalnya adik berencana berangkat pukul 9.30, tetapi setelah dinasihati kakak ia memutuskan berangkat pukul 9.00."
+ },
+ {
+  "level": "n4",
+  "id": "13",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "スーパーでアナウンスが流れています。何が安くなりますか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "本日は、午後六時から、お弁当とお寿司が三割引になります。野菜と果物は、今日は安くなりません。どうぞご利用ください。"
+   },
+   {
+    "speaker": 21,
+    "teks": "何が安くなりますか。"
+   }
+  ],
+  "pilihan": [
+   "野菜と果物",
+   "お肉と魚",
+   "飲み物とお菓子",
+   "お弁当とお寿司"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Mulai pukul 18.00 bekal (お弁当) dan sushi (お寿司) didiskon 30%. Sayur dan buah tidak didiskon."
+ },
+ {
+  "level": "n4",
+  "id": "14",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "大学で男の学生と女の学生が話しています。二人はどこで会いますか。"
+   },
+   {
+    "speaker": 12,
+    "teks": "明日の昼、一緒にご飯を食べない？"
+   },
+   {
+    "speaker": 8,
+    "teks": "いいね。図書館の前で会おうか。"
+   },
+   {
+    "speaker": 12,
+    "teks": "明日は図書館が休みだから、人が少ないかもしれないよ。食堂の前はどう？"
+   },
+   {
+    "speaker": 8,
+    "teks": "じゃあ、そうしよう。十二時にね。"
+   },
+   {
+    "speaker": 2,
+    "teks": "二人はどこで会いますか。"
+   }
+  ],
+  "pilihan": [
+   "図書館の前",
+   "駅の前",
+   "教室の前",
+   "食堂の前"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Usulan awal di depan perpustakaan diganti menjadi di depan kantin (食堂の前) dan keduanya sepakat."
+ },
+ {
+  "level": "n4",
+  "id": "15",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "病院で医者とおばあさんが話しています。おばあさんは薬をいつ飲みますか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "薬は、一日三回、食事のあとに飲んでください。"
+   },
+   {
+    "speaker": 16,
+    "teks": "寝る前にも飲まなければなりませんか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "いいえ、寝る前は飲まなくてもいいです。ただ、お酒は飲まないでください。"
+   },
+   {
+    "speaker": 16,
+    "teks": "わかりました。"
+   },
+   {
+    "speaker": 2,
+    "teks": "おばあさんは薬をいつ飲みますか。"
+   }
+  ],
+  "pilihan": [
+   "寝る前に飲む",
+   "食事の前に飲む",
+   "食事のあとに飲む",
+   "お酒と一緒に飲む"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Dokter berkata obat diminum tiga kali sehari setelah makan (食事のあとに). Tidak perlu minum sebelum tidur dan tidak boleh minum alkohol."
+ },
+ {
+  "level": "n4",
+  "id": "16",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "駅でアナウンスが流れています。中央駅へ行く人は、どうしなければなりませんか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "まもなく二番線に、急行の電車が参ります。この電車は、次の駅では止まりません。中央駅へ行くお客様は、次の各駅停車にお乗りください。"
+   },
+   {
+    "speaker": 21,
+    "teks": "中央駅へ行く人は、どうしなければなりませんか。"
+   }
+  ],
+  "pilihan": [
+   "次の各駅停車に乗る",
+   "急行に乗る",
+   "二番線で待つ",
+   "次の駅で降りる"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Kereta ekspres tidak berhenti di stasiun berikutnya, jadi penumpang tujuan Stasiun Chuo diminta naik kereta lokal (各駅停車) berikutnya."
+ },
+ {
+  "level": "n4",
+  "id": "17",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "古い本屋で客と店主が話しています。客はいくら払いますか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "この本はいくらですか。"
+   },
+   {
+    "speaker": 53,
+    "teks": "千二百円ですが、今日は二百円安くしますよ。"
+   },
+   {
+    "speaker": 8,
+    "teks": "ありがとうございます。じゃあ、この雑誌も一緒にください。"
+   },
+   {
+    "speaker": 53,
+    "teks": "雑誌は五百円です。合わせて、千五百円になります。"
+   },
+   {
+    "speaker": 2,
+    "teks": "客はいくら払いますか。"
+   }
+  ],
+  "pilihan": [
+   "千円",
+   "千五百円",
+   "千七百円",
+   "千二百円"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Buku 1.200 yen dipotong 200 yen menjadi 1.000 yen, ditambah majalah 500 yen, total 1.500 yen."
+ },
+ {
+  "level": "n4",
+  "id": "18",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "家で父と娘が話しています。娘は何を先にしなければなりませんか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "宿題はもう終わったのか。"
+   },
+   {
+    "speaker": 3,
+    "teks": "まだ。テレビを見てからやるよ。"
+   },
+   {
+    "speaker": 52,
+    "teks": "先にやりなさい。それから、部屋のそうじもしておきなさい。"
+   },
+   {
+    "speaker": 3,
+    "teks": "はーい。"
+   },
+   {
+    "speaker": 2,
+    "teks": "娘は何を先にしなければなりませんか。"
+   }
+  ],
+  "pilihan": [
+   "テレビを見る",
+   "部屋のそうじをする",
+   "宿題をする",
+   "お父さんと出かける"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Ayah menyuruh mengerjakan PR terlebih dahulu (先にやりなさい), baru membersihkan kamar."
+ },
+ {
+  "level": "n4",
+  "id": "19",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "電話で男の人とレストランの人が話しています。男の人は何時に行きますか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "はい、レストラン桜でございます。"
+   },
+   {
+    "speaker": 52,
+    "teks": "今晩、四人で予約したいのですが。"
+   },
+   {
+    "speaker": 14,
+    "teks": "申し訳ありません。六時は満席です。七時か八時なら大丈夫です。"
+   },
+   {
+    "speaker": 52,
+    "teks": "では、早いほうでお願いします。"
+   },
+   {
+    "speaker": 2,
+    "teks": "男の人は何時に行きますか。"
+   }
+  ],
+  "pilihan": [
+   "八時",
+   "六時",
+   "九時",
+   "七時"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Pukul 6 penuh; pilihan 7 atau 8, dan ia memilih yang lebih awal (早いほう), yaitu pukul 7."
+ },
+ {
+  "level": "n4",
+  "id": "20",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "学校で先生と学生が話しています。学生はいつ教室のそうじをしますか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "今日の放課後、教室のそうじをお願いできますか。"
+   },
+   {
+    "speaker": 12,
+    "teks": "すみません、今日は部活があります。"
+   },
+   {
+    "speaker": 29,
+    "teks": "じゃあ、明日の朝はどうですか。"
+   },
+   {
+    "speaker": 12,
+    "teks": "明日なら大丈夫です。"
+   },
+   {
+    "speaker": 2,
+    "teks": "学生はいつ教室のそうじをしますか。"
+   }
+  ],
+  "pilihan": [
+   "明日の朝",
+   "今日の放課後",
+   "明日の放課後",
+   "今日の朝"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Hari ini siswa ada kegiatan klub, lalu guru mengusulkan besok pagi dan siswa menyetujuinya."
+ },
+ {
+  "level": "n4",
+  "id": "21",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "会社で社長が話しています。来週の月曜日は、どうなりますか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "みなさん、来週の月曜日は、会社の創立記念日なので、休みです。ですから、金曜日までに仕事を終わらせておいてください。休みのあとは、火曜日の朝九時に集まってください。"
+   },
+   {
+    "speaker": 21,
+    "teks": "来週の月曜日は、どうなりますか。"
+   }
+  ],
+  "pilihan": [
+   "朝九時に集まる",
+   "会社が休みになる",
+   "仕事を終わらせる",
+   "会社で会議がある"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Senin depan adalah hari peringatan berdirinya perusahaan sehingga libur (休み). Pekerjaan diselesaikan sampai Jumat."
+ },
+ {
+  "level": "n4",
+  "id": "22",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "家で母と娘が話しています。娘は何を買いに行きますか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "カレーを作るから、にんじんとじゃがいもを買ってきてくれる？"
+   },
+   {
+    "speaker": 14,
+    "teks": "いいよ。肉も買ってくる？"
+   },
+   {
+    "speaker": 29,
+    "teks": "肉は冷蔵庫にあるから、買わなくていいわ。"
+   },
+   {
+    "speaker": 14,
+    "teks": "わかった。行ってきます。"
+   },
+   {
+    "speaker": 2,
+    "teks": "娘は何を買いに行きますか。"
+   }
+  ],
+  "pilihan": [
+   "にんじんとじゃがいも",
+   "にんじんと肉",
+   "じゃがいもと肉",
+   "カレーと肉"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Daging sudah ada di kulkas, jadi anak hanya perlu membeli wortel dan kentang."
+ },
+ {
+  "level": "n4",
+  "id": "23",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "道で女の人と男の人が話しています。女の人は郵便局へどうやって行きますか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "すみません、郵便局はどこですか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "この道をまっすぐ行って、二つ目の信号を右に曲がってください。"
+   },
+   {
+    "speaker": 8,
+    "teks": "二つ目の信号を右ですね。"
+   },
+   {
+    "speaker": 11,
+    "teks": "はい。銀行の隣にありますよ。"
+   },
+   {
+    "speaker": 2,
+    "teks": "女の人は郵便局へどうやって行きますか。"
+   }
+  ],
+  "pilihan": [
+   "一つ目の信号を右に曲がる",
+   "二つ目の信号を左に曲がる",
+   "二つ目の信号を右に曲がる",
+   "銀行の前で左に曲がる"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Jalan lurus, lalu belok kanan di lampu lalu lintas kedua (二つ目の信号を右). Kantor pos ada di sebelah bank."
+ },
+ {
+  "level": "n4",
+  "id": "24",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "留守番電話にメッセージが入っています。美容院の人は、木村さんに明日何時に来てほしいと言っていますか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "木村さん、美容院「花」です。明日のご予約ですが、先生が病気のため、お時間を変えていただけませんか。午後二時を三時にしていただけると助かります。ご連絡をお待ちしております。"
+   },
+   {
+    "speaker": 21,
+    "teks": "美容院の人は、木村さんに明日何時に来てほしいと言っていますか。"
+   }
+  ],
+  "pilihan": [
+   "午後一時",
+   "午前三時",
+   "午後二時",
+   "午後三時"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Karena stylist sakit, reservasi pukul 14.00 diminta dimundurkan menjadi pukul 15.00 (午後三時)."
+ },
+ {
+  "level": "n4",
+  "id": "25",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "家で兄と妹が話しています。二人は何を食べますか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "おなかがすいたな。何か食べようか。"
+   },
+   {
+    "speaker": 3,
+    "teks": "ピザが食べたい！"
+   },
+   {
+    "speaker": 11,
+    "teks": "でも、ピザは時間がかかるよ。ラーメンのほうが早いよ。"
+   },
+   {
+    "speaker": 3,
+    "teks": "じゃあ、ラーメンにしよう。"
+   },
+   {
+    "speaker": 2,
+    "teks": "二人は何を食べますか。"
+   }
+  ],
+  "pilihan": [
+   "ラーメン",
+   "ピザ",
+   "カレー",
+   "ご飯"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Pizza butuh waktu lama, sehingga adik setuju memilih ramen (ラーメン) yang lebih cepat."
+ },
+ {
+  "level": "n4",
+  "id": "26",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "会社で上司と女の人が話しています。女の人はこれから何をしますか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "山田さん、さっきのお客さんから電話があったよ。"
+   },
+   {
+    "speaker": 14,
+    "teks": "何と言っていましたか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "明日の会議を午後にしたいそうだ。メールで返事をしておいてくれ。"
+   },
+   {
+    "speaker": 14,
+    "teks": "はい。すぐに送ります。"
+   },
+   {
+    "speaker": 2,
+    "teks": "女の人はこれから何をしますか。"
+   }
+  ],
+  "pilihan": [
+   "お客さんに電話する",
+   "メールで返事をする",
+   "会議室を予約する",
+   "会議に出る"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Atasan meminta Yamada membalas pelanggan lewat email (メールで返事), dan ia akan segera mengirimnya."
+ },
+ {
+  "level": "n4",
+  "id": "27",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "先生が教室で話しています。学生は明日、何を持って来なければなりませんか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "明日は漢字のテストです。えんぴつと消しゴムを持って来てください。ペンは使わないでください。辞書も使えません。"
+   },
+   {
+    "speaker": 2,
+    "teks": "学生は明日、何を持って来なければなりませんか。"
+   }
+  ],
+  "pilihan": [
+   "ペンと辞書",
+   "辞書と消しゴム",
+   "えんぴつと消しゴム",
+   "ペンとえんぴつ"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Untuk tes kanji besok, murid harus membawa pensil dan penghapus. Pulpen dan kamus tidak boleh dipakai."
+ },
+ {
+  "level": "n4",
+  "id": "28",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "コンビニで客と店員が話しています。客はいくら払いますか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "おにぎりが二つで二百四十円、お茶が百二十円です。"
+   },
+   {
+    "speaker": 52,
+    "teks": "袋はいりません。"
+   },
+   {
+    "speaker": 8,
+    "teks": "かしこまりました。全部で三百六十円です。"
+   },
+   {
+    "speaker": 2,
+    "teks": "客はいくら払いますか。"
+   }
+  ],
+  "pilihan": [
+   "二百四十円",
+   "三百円",
+   "百二十円",
+   "三百六十円"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Onigiri 240 yen + teh 120 yen = total 360 yen (三百六十円). Kantong plastik tidak diambil."
+ },
+ {
+  "level": "n4",
+  "id": "29",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "家でおじいさんと孫が話しています。おじいさんは昨日の午後、何をしましたか。"
+   },
+   {
+    "speaker": 12,
+    "teks": "おじいちゃん、昨日は何をしたの？"
+   },
+   {
+    "speaker": 53,
+    "teks": "朝、公園を散歩して、そのあと、友達と将棋をしたよ。"
+   },
+   {
+    "speaker": 12,
+    "teks": "午後は？"
+   },
+   {
+    "speaker": 53,
+    "teks": "午後は疲れたから、家で寝ていたよ。"
+   },
+   {
+    "speaker": 2,
+    "teks": "おじいさんは昨日の午後、何をしましたか。"
+   }
+  ],
+  "pilihan": [
+   "家で寝た",
+   "公園を散歩した",
+   "将棋をした",
+   "友達に会いに行った"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Kakek jalan-jalan dan main shogi di pagi hari; sore harinya karena lelah ia tidur di rumah (家で寝ていた)."
+ },
+ {
+  "level": "n4",
+  "id": "30",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "図書館でアナウンスが流れています。図書館は何時に閉まりますか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "本日の閉館は午後五時です。五時十五分には、すべての利用者の方にお帰りいただきます。貸し出しをご希望の方は、四時四十五分までにカウンターへお越しください。"
+   },
+   {
+    "speaker": 21,
+    "teks": "図書館は何時に閉まりますか。"
+   }
+  ],
+  "pilihan": [
+   "四時四十五分",
+   "五時十五分",
+   "五時",
+   "六時"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Jam tutup perpustakaan adalah pukul 17.00. Pukul 17.15 adalah batas pengunjung harus pulang, dan 16.45 batas peminjaman."
+ },
+ {
+  "level": "n4",
+  "id": "31",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "ホテルで客と受付の人が話しています。今日の朝ごはんは何時からですか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "すみません、朝ごはんは何時からですか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "平日は六時半からですが、土曜日と日曜日は七時からです。"
+   },
+   {
+    "speaker": 52,
+    "teks": "今日は日曜日ですね。"
+   },
+   {
+    "speaker": 14,
+    "teks": "はい、一階のレストランでお召し上がりください。"
+   },
+   {
+    "speaker": 2,
+    "teks": "今日の朝ごはんは何時からですか。"
+   }
+  ],
+  "pilihan": [
+   "六時",
+   "六時半",
+   "六時四十五分",
+   "七時"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Hari biasa mulai 6.30, tetapi Sabtu dan Minggu mulai pukul 7.00. Hari ini Minggu, jadi sarapan mulai pukul 7.00."
+ },
+ {
+  "level": "n4",
+  "id": "32",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "学校で女の学生と男の学生が話しています。男の学生はなぜ学校を休みましたか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "昨日、どうして学校を休んだの？"
+   },
+   {
+    "speaker": 12,
+    "teks": "朝、熱があって、病院に行ったんだ。"
+   },
+   {
+    "speaker": 8,
+    "teks": "大丈夫？もう治った？"
+   },
+   {
+    "speaker": 12,
+    "teks": "うん、薬を飲んだから、元気になったよ。"
+   },
+   {
+    "speaker": 2,
+    "teks": "男の学生はなぜ学校を休みましたか。"
+   }
+  ],
+  "pilihan": [
+   "熱があったから",
+   "寝坊したから",
+   "部活があったから",
+   "電車が遅れたから"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Ia demam di pagi hari (熱があって) dan pergi ke rumah sakit, sehingga tidak masuk sekolah."
+ },
+ {
+  "level": "n4",
+  "id": "33",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "ラジオで天気予報を言っています。明日の午後はどんな天気ですか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "明日の朝は晴れますが、午後から雲が多くなり、夕方には雨が降るでしょう。夜は風が強くなりますので、気をつけてください。"
+   },
+   {
+    "speaker": 21,
+    "teks": "明日の午後はどんな天気ですか。"
+   }
+  ],
+  "pilihan": [
+   "晴れる",
+   "雲が多くなる",
+   "雨が強く降る",
+   "雪が降る"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Pagi cerah, sedangkan siang hari berawan (午後から雲が多くなり). Hujan baru turun menjelang sore."
+ },
+ {
+  "level": "n4",
+  "id": "34",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "会社で男の人と女の人が話しています。男の人は何時ごろ会社に着きますか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "すみません、電車が止まっているので、遅れます。"
+   },
+   {
+    "speaker": 14,
+    "teks": "何時ごろ着きそうですか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "十時ごろには着けると思います。"
+   },
+   {
+    "speaker": 14,
+    "teks": "わかりました。九時の会議は私が準備しておきますね。"
+   },
+   {
+    "speaker": 2,
+    "teks": "男の人は何時ごろ会社に着きますか。"
+   }
+  ],
+  "pilihan": [
+   "九時",
+   "九時半",
+   "十時",
+   "十時半"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Karena kereta berhenti, ia memperkirakan tiba sekitar pukul 10.00 (十時ごろ)."
+ },
+ {
+  "level": "n4",
+  "id": "35",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "靴屋で女の人と店員が話しています。女の人は何色の靴を買いますか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "この靴の黒はありますか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "黒は今日売れてしまいました。茶色と青ならあります。"
+   },
+   {
+    "speaker": 8,
+    "teks": "茶色は持っているので、青をください。"
+   },
+   {
+    "speaker": 11,
+    "teks": "はい、少々お待ちください。"
+   },
+   {
+    "speaker": 2,
+    "teks": "女の人は何色の靴を買いますか。"
+   }
+  ],
+  "pilihan": [
+   "黒",
+   "茶色",
+   "白",
+   "青"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Sepatu hitam sudah terjual dan ia sudah punya yang cokelat, jadi ia membeli yang biru (青)."
+ },
+ {
+  "level": "n4",
+  "id": "36",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "先生が教室で話しています。学生は何時までに集まらなければなりませんか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "明日は校外学習です。バスは八時に出ますので、七時四十五分までに校門の前に集まってください。遅れた人は待てませんから、気をつけてくださいね。"
+   },
+   {
+    "speaker": 2,
+    "teks": "学生は何時までに集まらなければなりませんか。"
+   }
+  ],
+  "pilihan": [
+   "七時四十五分",
+   "八時",
+   "七時",
+   "八時十五分"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Bus berangkat pukul 8.00, tetapi murid harus berkumpul di depan gerbang paling lambat pukul 7.45."
+ },
+ {
+  "level": "n4",
+  "id": "37",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "家で夫と妻が話しています。二人は日曜日に何をしますか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "日曜日は天気がいいみたいだから、どこかへ行かない？"
+   },
+   {
+    "speaker": 52,
+    "teks": "山に登りたいけど、先週膝が痛くなったからなあ。"
+   },
+   {
+    "speaker": 29,
+    "teks": "じゃあ、海まで車でドライブしましょうか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "いいね。そうしよう。"
+   },
+   {
+    "speaker": 2,
+    "teks": "二人は日曜日に何をしますか。"
+   }
+  ],
+  "pilihan": [
+   "山に登る",
+   "海へドライブに行く",
+   "家で休む",
+   "買い物に行く"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Karena lutut sang suami sakit, mereka tidak jadi mendaki gunung dan memutuskan berkendara ke laut."
+ },
+ {
+  "level": "n4",
+  "id": "38",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "郵便局で女の人と局員が話しています。女の人はいくら払いますか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "この荷物を北海道に送りたいんですが。"
+   },
+   {
+    "speaker": 11,
+    "teks": "普通の便だと五日かかって八百円、速達だと二日で千二百円です。"
+   },
+   {
+    "speaker": 8,
+    "teks": "来週の誕生日に間に合えばいいので、普通の便でお願いします。"
+   },
+   {
+    "speaker": 11,
+    "teks": "かしこまりました。"
+   },
+   {
+    "speaker": 2,
+    "teks": "女の人はいくら払いますか。"
+   }
+  ],
+  "pilihan": [
+   "五百円",
+   "千二百円",
+   "八百円",
+   "二千円"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Ia memilih pengiriman biasa (普通の便) seharga 800 yen karena masih sempat untuk ulang tahun minggu depan."
+ },
+ {
+  "level": "n4",
+  "id": "39",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "遊園地でアナウンスが流れています。迷子の子どもは今どこにいますか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "迷子のお知らせです。赤いシャツを着た五歳の男の子が、入口の案内所でお母さんを待っています。お母さんは、すぐに案内所までお越しください。"
+   },
+   {
+    "speaker": 21,
+    "teks": "迷子の子どもは今どこにいますか。"
+   }
+  ],
+  "pilihan": [
+   "入口の案内所",
+   "遊園地の食堂",
+   "トイレの前",
+   "駐車場"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Anak laki-laki yang hilang sedang menunggu ibunya di pusat informasi pintu masuk (入口の案内所)."
+ },
+ {
+  "level": "n4",
+  "id": "40",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "会社で部長が新しい社員に話しています。部長は、新しい社員にまず何をしてほしいと言っていますか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "みなさん、入社おめでとうございます。仕事を覚えるのは大変だと思いますが、わからないことは遠慮しないで聞いてください。まず、今日は会社の中を案内しますので、先輩について、各部屋の場所を覚えてください。"
+   },
+   {
+    "speaker": 21,
+    "teks": "部長は、新しい社員にまず何をしてほしいと言っていますか。"
+   }
+  ],
+  "pilihan": [
+   "先輩に質問する",
+   "資料を読む",
+   "部長に挨拶する",
+   "会社の部屋の場所を覚える"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Hal pertama adalah mengikuti senior dan menghafal letak setiap ruangan di kantor."
+ },
+ {
+  "level": "n4",
+  "id": "41",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "大学で女の学生と男の学生が話しています。男の学生はいつ本を返しますか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "先週貸した本、もう読んだ？"
+   },
+   {
+    "speaker": 12,
+    "teks": "ごめん、まだ半分しか読んでいないんだ。"
+   },
+   {
+    "speaker": 8,
+    "teks": "私は来週のレポートに使いたいから、金曜日までに返してくれる？"
+   },
+   {
+    "speaker": 12,
+    "teks": "わかった。木曜日までに読んで、金曜日に返すね。"
+   },
+   {
+    "speaker": 2,
+    "teks": "男の学生はいつ本を返しますか。"
+   }
+  ],
+  "pilihan": [
+   "木曜日",
+   "金曜日",
+   "来週の月曜日",
+   "今日"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Ia akan selesai membaca hari Kamis dan mengembalikan bukunya hari Jumat."
+ },
+ {
+  "level": "n4",
+  "id": "42",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "歯医者で女の人と受付の人が話しています。女の人は何曜日に行きますか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "歯が痛いので、予約したいんですが。"
+   },
+   {
+    "speaker": 14,
+    "teks": "今週は水曜日と金曜日が空いています。"
+   },
+   {
+    "speaker": 8,
+    "teks": "水曜日は仕事があって行けません。"
+   },
+   {
+    "speaker": 14,
+    "teks": "では、金曜日にしましょう。"
+   },
+   {
+    "speaker": 2,
+    "teks": "女の人は何曜日に行きますか。"
+   }
+  ],
+  "pilihan": [
+   "月曜日",
+   "水曜日",
+   "金曜日",
+   "日曜日"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Hari Rabu ia ada pekerjaan, jadi janji dibuat untuk hari Jumat (金曜日)."
+ },
+ {
+  "level": "n4",
+  "id": "43",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "店でアナウンスが流れています。この店は来月から何が変わりますか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "お客様にお知らせします。来月一日から、当店は営業時間が変わります。朝は九時から開店し、夜は九時に閉店いたします。これまでより一時間早く閉まります。"
+   },
+   {
+    "speaker": 21,
+    "teks": "この店は来月から何が変わりますか。"
+   }
+  ],
+  "pilihan": [
+   "夜、早く閉まる",
+   "朝、早く開く",
+   "日曜日が休みになる",
+   "値段が高くなる"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Mulai bulan depan toko tutup satu jam lebih awal (これまでより一時間早く閉まります), yaitu pukul 21.00."
+ },
+ {
+  "level": "n4",
+  "id": "44",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "家で姉と妹が話しています。妹は先に何をしますか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "私、今から買い物に行ってくるね。"
+   },
+   {
+    "speaker": 3,
+    "teks": "私も行きたい！"
+   },
+   {
+    "speaker": 14,
+    "teks": "だめよ。お母さんが帰る前に、洗濯物を取り込んでおいて。"
+   },
+   {
+    "speaker": 3,
+    "teks": "えー。じゃあ、そのあと、アイスを買ってきてね。"
+   },
+   {
+    "speaker": 2,
+    "teks": "妹は先に何をしますか。"
+   }
+  ],
+  "pilihan": [
+   "買い物に行く",
+   "アイスを食べる",
+   "お母さんを待つ",
+   "洗濯物を取り込む"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Kakak melarang adik ikut dan menyuruhnya mengangkat jemuran (洗濯物を取り込む) sebelum ibu pulang."
+ },
+ {
+  "level": "n4",
+  "id": "45",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "観光バスの中でガイドが話しています。昼ごはんはどこで食べますか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "みなさま、これから三十分ほどで、有名なお寺に着きます。お寺を見たあと、お寺の近くの店で昼ごはんを食べます。お土産は帰りのバスに乗る前に買ってください。"
+   },
+   {
+    "speaker": 21,
+    "teks": "昼ごはんはどこで食べますか。"
+   }
+  ],
+  "pilihan": [
+   "バスの中",
+   "お寺の近くの店",
+   "ホテル",
+   "お土産屋"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Setelah melihat kuil, makan siang di restoran dekat kuil (お寺の近くの店)."
+ },
+ {
+  "level": "n4",
+  "id": "46",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "駅でアナウンスが流れています。新宿行きの電車は、何番線から出ますか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "新宿行きの特急は、一番線から出る予定でしたが、変わりました。四番線から出ます。階段が混んでいますので、ゆっくり歩いてください。"
+   },
+   {
+    "speaker": 21,
+    "teks": "新宿行きの電車は、何番線から出ますか。"
+   }
+  ],
+  "pilihan": [
+   "一番線",
+   "二番線",
+   "四番線",
+   "五番線"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Rencana awal jalur 1 diubah, kereta ekspres tujuan Shinjuku berangkat dari jalur 4 (四番線)."
+ },
+ {
+  "level": "n4",
+  "id": "47",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "アルバイト先で店長と高校生が話しています。高校生は何曜日に働きますか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "来週のシフトなんだけど、土曜日は働けるかな。"
+   },
+   {
+    "speaker": 12,
+    "teks": "土曜日は試験があるので、日曜日ならできます。"
+   },
+   {
+    "speaker": 11,
+    "teks": "じゃあ、日曜日の朝から夕方までお願いね。"
+   },
+   {
+    "speaker": 12,
+    "teks": "はい、わかりました。"
+   },
+   {
+    "speaker": 2,
+    "teks": "高校生は何曜日に働きますか。"
+   }
+  ],
+  "pilihan": [
+   "日曜日",
+   "土曜日",
+   "金曜日",
+   "月曜日"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Hari Sabtu ia ada ujian, jadi ia bekerja hari Minggu dari pagi sampai sore."
+ },
+ {
+  "level": "n4",
+  "id": "48",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "学校で先生が話しています。来週の水曜日はどうなりますか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "来週の水曜日は、運動会の練習のため、授業がありません。体操服を着て、九時に運動場に集まってください。お弁当は持って来なくてもいいです。"
+   },
+   {
+    "speaker": 2,
+    "teks": "来週の水曜日はどうなりますか。"
+   }
+  ],
+  "pilihan": [
+   "テストがある",
+   "遠足に行く",
+   "授業が午後まである",
+   "運動会の練習をする"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Rabu depan tidak ada pelajaran karena diganti latihan untuk acara olahraga (運動会の練習)."
+ },
+ {
+  "level": "n4",
+  "id": "49",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "留守番電話にメッセージが入っています。男の人は、何を知らせていますか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "山下さん、宅配便です。今日、お荷物をお届けに来ましたが、お留守でした。明日の午前中にもう一度来ますので、家にいてください。もし都合が悪い場合は、この番号に電話をください。"
+   },
+   {
+    "speaker": 21,
+    "teks": "男の人は、何を知らせていますか。"
+   }
+  ],
+  "pilihan": [
+   "荷物を郵便局に送った",
+   "明日もう一度荷物を届けに来る",
+   "荷物を捨てた",
+   "今日荷物が届く"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Kurir tidak bertemu penerima hari ini dan akan datang lagi besok pagi (明日の午前中にもう一度来ます)."
+ },
+ {
+  "level": "n4",
+  "id": "50",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "家で父と息子が話しています。息子は何をしてしまいましたか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "このコップ、割れているけど、誰が割ったんだ。"
+   },
+   {
+    "speaker": 12,
+    "teks": "ごめん、僕。さっき、掃除をしているときに落としてしまったんだ。"
+   },
+   {
+    "speaker": 52,
+    "teks": "けがはなかったか。"
+   },
+   {
+    "speaker": 12,
+    "teks": "うん、大丈夫。破片は全部片づけたよ。"
+   },
+   {
+    "speaker": 2,
+    "teks": "息子は何をしてしまいましたか。"
+   }
+  ],
+  "pilihan": [
+   "けがをした",
+   "掃除を忘れた",
+   "コップを割った",
+   "破片を捨て忘れた"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Anak menjatuhkan gelas saat bersih-bersih sehingga pecah (コップを割ってしまった). Ia tidak terluka."
+ },
+ {
+  "level": "n4",
+  "id": "51",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "町のスピーカーからお知らせが流れています。今度の日曜日に何がありますか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "町民のみなさんにお知らせします。今度の日曜日、午前十時から公園で町のお祭りがあります。たくさんの屋台が出ますので、ぜひ来てください。雨の場合は、体育館で行います。"
+   },
+   {
+    "speaker": 21,
+    "teks": "今度の日曜日に何がありますか。"
+   }
+  ],
+  "pilihan": [
+   "町のお祭り",
+   "マラソン大会",
+   "運動会",
+   "音楽会"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Hari Minggu ini ada festival kota (町のお祭り) pukul 10.00 di taman; jika hujan dipindah ke gedung olahraga."
+ },
+ {
+  "level": "n4",
+  "id": "52",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "空港でアナウンスが流れています。大阪行きの飛行機は、どうなりましたか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "十四時発、大阪行き一〇二便は、霧のため、出発が遅れております。出発は十五時三十分の予定です。お客様は、ゲートの近くでお待ちください。"
+   },
+   {
+    "speaker": 21,
+    "teks": "大阪行きの飛行機は、どうなりましたか。"
+   }
+  ],
+  "pilihan": [
+   "出発が早くなった",
+   "中止になった",
+   "別の空港に行く",
+   "出発が遅れている"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Karena kabut, keberangkatan pesawat ke Osaka tertunda (出発が遅れております) menjadi sekitar pukul 15.30."
+ },
+ {
+  "level": "n4",
+  "id": "53",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "家で姉と弟が話しています。二人は何で旅行に行きますか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "来月の旅行は、新幹線で行く？"
+   },
+   {
+    "speaker": 11,
+    "teks": "新幹線は高いから、バスで行こうよ。"
+   },
+   {
+    "speaker": 14,
+    "teks": "バスは時間がかかるし、疲れるよ。"
+   },
+   {
+    "speaker": 11,
+    "teks": "そうか。じゃあ、少し高くても新幹線にしよう。"
+   },
+   {
+    "speaker": 2,
+    "teks": "二人は何で旅行に行きますか。"
+   }
+  ],
+  "pilihan": [
+   "バス",
+   "新幹線",
+   "飛行機",
+   "車"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Adik awalnya mengusulkan bus, tetapi akhirnya setuju naik shinkansen walau lebih mahal."
+ },
+ {
+  "level": "n4",
+  "id": "54",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "図書館で男の学生と図書館の人が話しています。男の学生は本をいつまでに返さなければなりませんか。"
+   },
+   {
+    "speaker": 12,
+    "teks": "この本を借りたいんですが。"
+   },
+   {
+    "speaker": 14,
+    "teks": "貸し出しは二週間です。来月の十日までに返してください。"
+   },
+   {
+    "speaker": 12,
+    "teks": "延長はできますか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "はい、もう一週間できますが、予約が入っていない場合だけです。"
+   },
+   {
+    "speaker": 2,
+    "teks": "男の学生は本を最初いつまでに返さなければなりませんか。"
+   }
+  ],
+  "pilihan": [
+   "今月の十日",
+   "来週の十日",
+   "来月の十日",
+   "再来月の十日"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Batas pengembalian awal adalah tanggal 10 bulan depan (来月の十日). Perpanjangan satu minggu hanya jika tidak ada yang memesan."
+ },
+ {
+  "level": "n4",
+  "id": "55",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "店で女の人と店員が話しています。女の人は何を買いますか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "友達の誕生日プレゼントを探しているんですが。"
+   },
+   {
+    "speaker": 11,
+    "teks": "財布やかばんはいかがですか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "友達はいつも本を読んでいるので、本を入れるかばんがいいかな。"
+   },
+   {
+    "speaker": 11,
+    "teks": "それなら、この大きいかばんが丈夫で人気ですよ。"
+   },
+   {
+    "speaker": 8,
+    "teks": "じゃあ、それをください。"
+   },
+   {
+    "speaker": 2,
+    "teks": "女の人は何を買いますか。"
+   }
+  ],
+  "pilihan": [
+   "大きいかばん",
+   "財布",
+   "本",
+   "小さいかばん"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Karena temannya suka membaca buku, ia memilih tas besar yang kuat (大きいかばん)."
+ },
+ {
+  "level": "n4",
+  "id": "56",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "学校で先生と学生が話しています。学生は大学で何を勉強したいですか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "卒業したら、大学で何を勉強したいですか。"
+   },
+   {
+    "speaker": 12,
+    "teks": "経済を勉強したいです。"
+   },
+   {
+    "speaker": 29,
+    "teks": "将来、会社で働きたいんですか。"
+   },
+   {
+    "speaker": 12,
+    "teks": "いいえ、自分の店を持ちたいので、経営も勉強するつもりです。"
+   },
+   {
+    "speaker": 2,
+    "teks": "学生は大学で何を勉強したいですか。"
+   }
+  ],
+  "pilihan": [
+   "医学",
+   "文学",
+   "外国語",
+   "経済と経営"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Siswa ingin belajar ekonomi (経済) dan juga manajemen (経営) karena ingin punya toko sendiri."
+ },
+ {
+  "level": "n4",
+  "id": "57",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "タクシーの中で男の人と運転手が話しています。男の人はどこで降りますか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "すみません、駅まで行ってください。"
+   },
+   {
+    "speaker": 11,
+    "teks": "駅の北口と南口がありますが、どちらですか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "友達は、南口のコンビニの前で待っています。"
+   },
+   {
+    "speaker": 11,
+    "teks": "では、南口に着いたら、コンビニの前に止めますね。"
+   },
+   {
+    "speaker": 2,
+    "teks": "男の人はどこで降りますか。"
+   }
+  ],
+  "pilihan": [
+   "北口",
+   "南口のコンビニの前",
+   "駅の中",
+   "北口の銀行の前"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Temannya menunggu di depan minimarket di pintu selatan, sehingga taksi berhenti di sana."
+ },
+ {
+  "level": "n4",
+  "id": "58",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "家で母と子どもが話しています。子どもは何をしてはいけませんか。"
+   },
+   {
+    "speaker": 3,
+    "teks": "お母さん、ゲームをしてもいい？"
+   },
+   {
+    "speaker": 29,
+    "teks": "宿題が終わったら、三十分だけいいわよ。"
+   },
+   {
+    "speaker": 3,
+    "teks": "やったあ！テレビも見ていい？"
+   },
+   {
+    "speaker": 29,
+    "teks": "テレビはだめ。ゲームのあとは、お風呂に入りなさい。"
+   },
+   {
+    "speaker": 2,
+    "teks": "子どもは何をしてはいけませんか。"
+   }
+  ],
+  "pilihan": [
+   "ゲームをする",
+   "宿題をする",
+   "テレビを見る",
+   "お風呂に入る"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Ibu melarang menonton televisi (テレビはだめ). Bermain game boleh 30 menit setelah PR selesai."
+ },
+ {
+  "level": "n4",
+  "id": "59",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "会社で男の人と女の人が話しています。会議は何階の部屋でしますか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "明日の会議の部屋は、三階の大きい部屋でいいですか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "三階は工事中で使えません。二階の会議室になります。"
+   },
+   {
+    "speaker": 11,
+    "teks": "二階ですね。人数は十人ですから、大丈夫でしょう。"
+   },
+   {
+    "speaker": 14,
+    "teks": "はい、予約しておきました。"
+   },
+   {
+    "speaker": 2,
+    "teks": "会議は何階の部屋でしますか。"
+   }
+  ],
+  "pilihan": [
+   "二階",
+   "三階",
+   "一階",
+   "四階"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Lantai 3 sedang direnovasi, sehingga rapat diadakan di ruang rapat lantai 2."
+ },
+ {
+  "level": "n4",
+  "id": "60",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "病院で医者と女の人が話しています。女の人はこれからどうしなければなりませんか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "風邪ですね。薬を出しますから、今日は早く寝てください。"
+   },
+   {
+    "speaker": 8,
+    "teks": "明日は仕事を休んだほうがいいですか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "熱があるので、二、三日休んで、ゆっくりしたほうがいいですよ。"
+   },
+   {
+    "speaker": 8,
+    "teks": "わかりました。会社に連絡します。"
+   },
+   {
+    "speaker": 2,
+    "teks": "女の人はこれからどうしなければなりませんか。"
+   }
+  ],
+  "pilihan": [
+   "仕事に行く",
+   "運動する",
+   "お酒を飲む",
+   "家で休んで寝る"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Dokter menyarankan istirahat 2–3 hari dan tidur lebih awal karena demam (二、三日休んで、ゆっくりしたほうがいい)."
+ },
+ {
+  "level": "n4",
+  "id": "61",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "電気屋で男の人と店員が話しています。男の人はどのテレビを買いますか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "新しいテレビがほしいんですが、安いのはありますか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "こちらの三万円のと、あちらの五万円のがあります。五万円のほうは、大きくて、インターネットも見られます。"
+   },
+   {
+    "speaker": 52,
+    "teks": "私は映画をよく見るので、大きいほうがいいです。"
+   },
+   {
+    "speaker": 11,
+    "teks": "それでしたら、五万円のほうがおすすめです。"
+   },
+   {
+    "speaker": 52,
+    "teks": "じゃあ、それをください。"
+   },
+   {
+    "speaker": 2,
+    "teks": "男の人はどのテレビを買いますか。"
+   }
+  ],
+  "pilihan": [
+   "三万円のテレビ",
+   "五万円のテレビ",
+   "小さいテレビ",
+   "古いテレビ"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Ia suka menonton film sehingga memilih TV yang lebih besar, yaitu yang seharga 50.000 yen."
+ },
+ {
+  "level": "n4",
+  "id": "62",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "家で姉と妹が話しています。誕生日パーティーはいつしますか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "来週の木曜日はお母さんの誕生日だけど、パーティーはいつする？"
+   },
+   {
+    "speaker": 8,
+    "teks": "木曜日は私、バイトがあるから、その前の日曜日がいいな。"
+   },
+   {
+    "speaker": 14,
+    "teks": "日曜日は私が出張でいないの。土曜日はどう？"
+   },
+   {
+    "speaker": 8,
+    "teks": "土曜日なら大丈夫。"
+   },
+   {
+    "speaker": 2,
+    "teks": "誕生日パーティーはいつしますか。"
+   }
+  ],
+  "pilihan": [
+   "木曜日",
+   "日曜日",
+   "金曜日",
+   "土曜日"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Hari Minggu kakak ada dinas luar, jadi mereka sepakat mengadakan pesta hari Sabtu (土曜日)."
+ },
+ {
+  "level": "n4",
+  "id": "63",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "学校で先生が話しています。明日の運動会はどうなりますか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "明日は雨が降りそうなので、運動会は中止になります。そのかわり、日曜日に行います。朝八時に学校に来てください。"
+   },
+   {
+    "speaker": 21,
+    "teks": "明日の運動会はどうなりますか。"
+   }
+  ],
+  "pilihan": [
+   "中止になる",
+   "午後から行う",
+   "体育館で行う",
+   "朝八時に行う"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Karena diperkirakan hujan, acara olahraga besok dibatalkan (中止) dan dipindah ke hari Minggu."
+ },
+ {
+  "level": "n4",
+  "id": "64",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "銀行で男の人と銀行員が話しています。男の人は最初に何をしなければなりませんか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "口座を作りたいのですが。"
+   },
+   {
+    "speaker": 14,
+    "teks": "こちらの紙に名前と住所を書いてください。それから、身分証明書を見せてください。"
+   },
+   {
+    "speaker": 52,
+    "teks": "身分証明書は、運転免許証でもいいですか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "はい、大丈夫です。"
+   },
+   {
+    "speaker": 2,
+    "teks": "男の人は最初に何をしなければなりませんか。"
+   }
+  ],
+  "pilihan": [
+   "身分証明書を買う",
+   "運転免許を取る",
+   "紙に名前と住所を書く",
+   "お金を入れる"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Petugas meminta menulis nama dan alamat di kertas terlebih dahulu, baru menunjukkan kartu identitas."
+ },
+ {
+  "level": "n4",
+  "id": "65",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "家で母と子どもが話しています。子どもはおやつの前に何をしなければなりませんか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "犬の散歩に行ってきてくれる？"
+   },
+   {
+    "speaker": 3,
+    "teks": "うん。帰ってきたら、おやつを食べてもいい？"
+   },
+   {
+    "speaker": 29,
+    "teks": "ええ。でもその前に、犬の足を拭いて、手を洗いなさい。"
+   },
+   {
+    "speaker": 3,
+    "teks": "わかった。"
+   },
+   {
+    "speaker": 2,
+    "teks": "子どもはおやつの前に何をしなければなりませんか。"
+   }
+  ],
+  "pilihan": [
+   "宿題をする",
+   "犬と遊ぶ",
+   "犬の足を拭いて手を洗う",
+   "お風呂に入る"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Sebelum makan camilan, anak harus mengelap kaki anjing dan mencuci tangan."
+ },
+ {
+  "level": "n4",
+  "id": "66",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "美術館でアナウンスが流れています。この美術館でしてはいけないことは何ですか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "本日はご来館ありがとうございます。館内では、写真をとらないでください。また、大きい声で話さないでください。かばんは入口のロッカーに入れることができます。"
+   },
+   {
+    "speaker": 21,
+    "teks": "この美術館でしてはいけないことは何ですか。"
+   }
+  ],
+  "pilihan": [
+   "写真をとること",
+   "かばんをロッカーに入れること",
+   "絵を見ること",
+   "静かに歩くこと"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Di dalam museum dilarang mengambil foto (写真をとらないでください). Menaruh tas di loker boleh."
+ },
+ {
+  "level": "n4",
+  "id": "67",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "大学で女の学生と男の学生が話しています。男の学生は土曜日に何をしますか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "土曜日、引っ越しをするんだけど、手伝ってくれない？"
+   },
+   {
+    "speaker": 12,
+    "teks": "いいよ。何時から？"
+   },
+   {
+    "speaker": 8,
+    "teks": "朝十時から。車は兄が出してくれるから、荷物を運ぶだけでいいの。"
+   },
+   {
+    "speaker": 12,
+    "teks": "わかった。十時に行くね。"
+   },
+   {
+    "speaker": 2,
+    "teks": "男の学生は土曜日に何をしますか。"
+   }
+  ],
+  "pilihan": [
+   "車を運転する",
+   "部屋を探す",
+   "食事を作る",
+   "荷物を運ぶ"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Mobil disediakan oleh kakaknya, sehingga ia hanya perlu mengangkut barang (荷物を運ぶ)."
+ },
+ {
+  "level": "n4",
+  "id": "68",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "薬局でおばあさんと薬剤師が話しています。薬は一日に何回飲みますか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "この薬は、朝と夜、一日二回飲んでください。"
+   },
+   {
+    "speaker": 16,
+    "teks": "食事の前ですか、あとですか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "食べたあとに飲んでください。胃が痛くなることがありますから。"
+   },
+   {
+    "speaker": 16,
+    "teks": "わかりました。"
+   },
+   {
+    "speaker": 2,
+    "teks": "薬は一日に何回飲みますか。"
+   }
+  ],
+  "pilihan": [
+   "一日一回",
+   "一日二回",
+   "一日三回",
+   "一日四回"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Obat diminum pagi dan malam, yaitu dua kali sehari (一日二回), sesudah makan."
+ },
+ {
+  "level": "n4",
+  "id": "69",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "会社で上司と女の人が話しています。女の人は今日中に何をしますか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "来週の出張のことだけど、新幹線の切符は買ってあるかい。"
+   },
+   {
+    "speaker": 14,
+    "teks": "はい、昨日買っておきました。"
+   },
+   {
+    "speaker": 52,
+    "teks": "ホテルは？"
+   },
+   {
+    "speaker": 14,
+    "teks": "まだです。今日中に予約しておきます。"
+   },
+   {
+    "speaker": 2,
+    "teks": "女の人は今日中に何をしますか。"
+   }
+  ],
+  "pilihan": [
+   "新幹線の切符を買う",
+   "会議の資料を作る",
+   "出張に行く",
+   "ホテルを予約する"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Tiket shinkansen sudah dibeli kemarin; hotel belum, jadi ia akan memesannya hari ini."
+ },
+ {
+  "level": "n4",
+  "id": "70",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "プールで先生が話しています。学生は泳ぐ前に、まず何をしなければなりませんか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "みなさん、泳ぐ前に、必ずシャワーを浴びてください。それから、準備体操をしてから、プールに入りましょう。髪の長い人は、帽子をかぶってくださいね。"
+   },
+   {
+    "speaker": 21,
+    "teks": "学生は泳ぐ前に、まず何をしなければなりませんか。"
+   }
+  ],
+  "pilihan": [
+   "準備体操をする",
+   "帽子をかぶる",
+   "シャワーを浴びる",
+   "プールに入る"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Urutannya: mandi di shower (シャワーを浴びる) dahulu, lalu pemanasan, kemudian masuk kolam."
+ },
+ {
+  "level": "n4",
+  "id": "71",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "学校で男の学生と女の学生が話しています。二人はどこで練習しますか。"
+   },
+   {
+    "speaker": 12,
+    "teks": "今日、テニスの練習はどこでする？"
+   },
+   {
+    "speaker": 8,
+    "teks": "グラウンドは野球部が使うらしいよ。体育館はどう？"
+   },
+   {
+    "speaker": 12,
+    "teks": "体育館はバレーボール部が使っているよ。"
+   },
+   {
+    "speaker": 8,
+    "teks": "じゃあ、校舎の裏のコートにしよう。"
+   },
+   {
+    "speaker": 2,
+    "teks": "二人はどこで練習しますか。"
+   }
+  ],
+  "pilihan": [
+   "グラウンド",
+   "校舎の裏のコート",
+   "体育館",
+   "公園"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Lapangan dipakai klub bisbol dan gedung olahraga dipakai klub voli, jadi mereka berlatih di lapangan di belakang gedung sekolah."
+ },
+ {
+  "level": "n4",
+  "id": "72",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "八百屋でお客さんと店の人が話しています。お客さんは何を買いますか。"
+   },
+   {
+    "speaker": 16,
+    "teks": "トマトとなすをください。"
+   },
+   {
+    "speaker": 53,
+    "teks": "トマトは五個百円、なすは三本百円です。今日はきゅうりが安いよ。"
+   },
+   {
+    "speaker": 16,
+    "teks": "じゃあ、トマトときゅうりをもらおうかしら。"
+   },
+   {
+    "speaker": 53,
+    "teks": "ありがとう。"
+   },
+   {
+    "speaker": 2,
+    "teks": "お客さんは何を買いますか。"
+   }
+  ],
+  "pilihan": [
+   "トマトときゅうり",
+   "トマトとなす",
+   "なすときゅうり",
+   "きゅうりだけ"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Pelanggan mengubah pilihannya: terong diganti mentimun karena mentimun sedang murah, jadi ia membeli tomat dan mentimun."
+ },
+ {
+  "level": "n4",
+  "id": "73",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "会社で放送が流れています。社員は明日の朝、何を使うことができませんか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "社員のみなさんにお知らせします。明日の朝、エレベーターの検査をします。八時から十時まで、エレベーターが使えません。階段を使ってください。"
+   },
+   {
+    "speaker": 21,
+    "teks": "社員は明日の朝、何を使うことができませんか。"
+   }
+  ],
+  "pilihan": [
+   "エレベーター",
+   "階段",
+   "会議室",
+   "駐車場"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Besok pagi pukul 8–10 ada pemeriksaan lift sehingga lift tidak bisa dipakai."
+ },
+ {
+  "level": "n4",
+  "id": "74",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "レストランの留守番電話のメッセージを聞いています。このレストランは、水曜日は何時まで開いていますか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "お電話ありがとうございます。レストラン「みどり」です。営業時間は、月曜日から金曜日は午前十一時から午後九時まで、土曜日と日曜日は午後十時までです。毎週火曜日はお休みです。"
+   },
+   {
+    "speaker": 21,
+    "teks": "このレストランは、水曜日は何時まで開いていますか。"
+   }
+  ],
+  "pilihan": [
+   "午後八時",
+   "午後九時",
+   "午後十時",
+   "午後十一時"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Senin sampai Jumat buka hingga pukul 21.00, jadi hari Rabu tutup pukul 21.00. Pukul 22.00 hanya untuk akhir pekan."
+ },
+ {
+  "level": "n4",
+  "id": "75",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "家でおじいさんと孫が話しています。孫は今日、何をもらいましたか。"
+   },
+   {
+    "speaker": 3,
+    "teks": "おじいちゃん、そのかばん、きれいだね。"
+   },
+   {
+    "speaker": 53,
+    "teks": "これは、昔、おじいちゃんが旅行で買ったかばんだよ。君が大きくなったら、あげよう。"
+   },
+   {
+    "speaker": 3,
+    "teks": "ほんとう？ありがとう。"
+   },
+   {
+    "speaker": 53,
+    "teks": "今日はこっちの小さい時計をあげるよ。"
+   },
+   {
+    "speaker": 2,
+    "teks": "孫は今日、何をもらいましたか。"
+   }
+  ],
+  "pilihan": [
+   "かばん",
+   "旅行",
+   "時計",
+   "お金"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Tas akan diberikan nanti saat sang cucu besar; hari ini ia menerima jam tangan kecil (小さい時計)."
+ },
+ {
+  "level": "n4",
+  "id": "76",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "電話で女の人と店員が話しています。店員は明日何をしますか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "洗濯機が動かなくなってしまったんです。"
+   },
+   {
+    "speaker": 11,
+    "teks": "明日の午後なら、見に行けますが、いかがですか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "午前中は家にいないので、午後でお願いします。"
+   },
+   {
+    "speaker": 11,
+    "teks": "かしこまりました。三時ごろ伺います。"
+   },
+   {
+    "speaker": 2,
+    "teks": "店員は明日何をしますか。"
+   }
+  ],
+  "pilihan": [
+   "洗濯機を買う",
+   "電話をする",
+   "午前中に洗濯する",
+   "女の人の家へ行く"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Petugas toko akan datang ke rumah pelanggan sekitar pukul 15.00 untuk memeriksa mesin cuci."
+ },
+ {
+  "level": "n4",
+  "id": "77",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "自転車屋で男の人と店員が話しています。自転車はいつできますか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "自転車のタイヤがパンクしてしまったんです。"
+   },
+   {
+    "speaker": 11,
+    "teks": "見てみますね。うーん、少し時間がかかりそうです。明日の夕方にできます。"
+   },
+   {
+    "speaker": 52,
+    "teks": "今日は無理ですか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "はい、すみません。"
+   },
+   {
+    "speaker": 2,
+    "teks": "自転車はいつできますか。"
+   }
+  ],
+  "pilihan": [
+   "今日の夕方",
+   "明日の夕方",
+   "明日の朝",
+   "あさって"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Perbaikan ban sepeda butuh waktu dan baru selesai besok sore (明日の夕方)."
+ },
+ {
+  "level": "n4",
+  "id": "78",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "先生が教室で話しています。学生は来週の金曜日までに何をしなければなりませんか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "来週の金曜日までに、作文を提出してください。題は「私の国」です。二百字から三百字で書いてください。書き終わったら、先生の机の上に置いてください。"
+   },
+   {
+    "speaker": 21,
+    "teks": "学生は来週の金曜日までに何をしなければなりませんか。"
+   }
+  ],
+  "pilihan": [
+   "作文を出す",
+   "テストを受ける",
+   "本を読む",
+   "先生と話す"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Murid harus mengumpulkan karangan (作文を提出) berjudul 'Negaraku' paling lambat Jumat depan."
+ },
+ {
+  "level": "n4",
+  "id": "79",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "喫茶店で女の人二人が話しています。一人いくら払いますか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "ここは私がおごるわ。"
+   },
+   {
+    "speaker": 8,
+    "teks": "いえ、悪いです。割り勘にしましょう。"
+   },
+   {
+    "speaker": 14,
+    "teks": "じゃあ、半分ずつね。全部で二千四百円だから、一人千二百円。"
+   },
+   {
+    "speaker": 8,
+    "teks": "はい。"
+   },
+   {
+    "speaker": 2,
+    "teks": "一人いくら払いますか。"
+   }
+  ],
+  "pilihan": [
+   "二千四百円",
+   "六百円",
+   "二千円",
+   "千二百円"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Total 2.400 yen dibagi dua (割り勘), sehingga masing-masing membayar 1.200 yen."
+ },
+ {
+  "level": "n4",
+  "id": "80",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "家で父と息子が話しています。息子は何時までに帰らなければなりませんか。"
+   },
+   {
+    "speaker": 12,
+    "teks": "今晩、友達と花火を見に行ってもいい？"
+   },
+   {
+    "speaker": 52,
+    "teks": "いいけど、何時に帰ってくるんだ。"
+   },
+   {
+    "speaker": 12,
+    "teks": "花火は九時に終わるから、十時には帰れるよ。"
+   },
+   {
+    "speaker": 52,
+    "teks": "十時は遅いな。九時半までに帰りなさい。"
+   },
+   {
+    "speaker": 2,
+    "teks": "息子は何時までに帰らなければなりませんか。"
+   }
+  ],
+  "pilihan": [
+   "九時",
+   "十時",
+   "九時半",
+   "十時半"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Anak mengusulkan pukul 10.00, tetapi ayah menyuruhnya pulang paling lambat pukul 9.30."
+ },
+ {
+  "level": "n4",
+  "id": "81",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "大学で学生と先生が話しています。学生はレポートをいつまでに出しますか。"
+   },
+   {
+    "speaker": 12,
+    "teks": "先生、レポートの締め切りは金曜日ですが、少し遅れてもいいですか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "来週の月曜日なら待てますが、それ以上は無理ですよ。"
+   },
+   {
+    "speaker": 12,
+    "teks": "わかりました。月曜日の朝、出します。"
+   },
+   {
+    "speaker": 29,
+    "teks": "お願いしますね。"
+   },
+   {
+    "speaker": 2,
+    "teks": "学生はレポートをいつまでに出しますか。"
+   }
+  ],
+  "pilihan": [
+   "金曜日",
+   "土曜日",
+   "月曜日",
+   "火曜日"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Batas awal Jumat diperpanjang hingga Senin depan (月曜日), dan mahasiswa akan mengumpulkannya Senin pagi."
+ },
+ {
+  "level": "n4",
+  "id": "82",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "駅で駅員が話しています。中央駅へ行くお客さんは、どうしなければなりませんか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "ただいま、事故のため、この電車は次の駅までしか行きません。中央駅へ行くお客様は、次の駅でバスに乗り換えてください。"
+   },
+   {
+    "speaker": 21,
+    "teks": "中央駅へ行くお客さんは、どうしなければなりませんか。"
+   }
+  ],
+  "pilihan": [
+   "この電車に乗り続ける",
+   "タクシーに乗る",
+   "駅で待つ",
+   "次の駅でバスに乗り換える"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Kereta hanya sampai stasiun berikutnya karena kecelakaan; penumpang tujuan Stasiun Chuo harus berpindah ke bus di sana."
+ },
+ {
+  "level": "n4",
+  "id": "83",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "会社で上司と女の人が話しています。上司は女の人に何を頼みましたか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "午後のお客さんに出すお茶を、用意しておいてくれないか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "はい。何人分ですか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "五人分お願いします。"
+   },
+   {
+    "speaker": 14,
+    "teks": "わかりました。"
+   },
+   {
+    "speaker": 2,
+    "teks": "上司は女の人に何を頼みましたか。"
+   }
+  ],
+  "pilihan": [
+   "お茶を用意すること",
+   "お客さんに電話すること",
+   "会議室を掃除すること",
+   "資料をコピーすること"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Atasan meminta teh untuk tamu sore hari disiapkan sebanyak 5 porsi."
+ },
+ {
+  "level": "n4",
+  "id": "84",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "家で姉と妹が話しています。妹は何を持って行くのを忘れましたか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "学校に行く準備はできた？"
+   },
+   {
+    "speaker": 3,
+    "teks": "あ、体操服を忘れてしまった。"
+   },
+   {
+    "speaker": 14,
+    "teks": "カバンの中にハンカチは入れた？"
+   },
+   {
+    "speaker": 3,
+    "teks": "うん、それは入れたよ。体操服は洗濯機の中だ。"
+   },
+   {
+    "speaker": 2,
+    "teks": "妹は何を持って行くのを忘れましたか。"
+   }
+  ],
+  "pilihan": [
+   "ハンカチ",
+   "体操服",
+   "お弁当",
+   "宿題"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Adik lupa membawa pakaian olahraga (体操服). Saputangan sudah dimasukkan ke tas."
+ },
+ {
+  "level": "n4",
+  "id": "85",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "コンビニで先輩と新しいアルバイトが話しています。新しいアルバイトは最初に何をしますか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "今日から、よろしくね。まず、ロッカーに荷物を入れて、制服に着替えてきて。"
+   },
+   {
+    "speaker": 12,
+    "teks": "はい。"
+   },
+   {
+    "speaker": 11,
+    "teks": "そのあと、レジの使い方を教えるから、事務所に来てください。"
+   },
+   {
+    "speaker": 12,
+    "teks": "わかりました。"
+   },
+   {
+    "speaker": 2,
+    "teks": "新しいアルバイトは最初に何をしますか。"
+   }
+  ],
+  "pilihan": [
+   "レジを使う",
+   "事務所に行く",
+   "掃除をする",
+   "着替える"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Hal pertama adalah menaruh barang di loker dan berganti seragam (着替える), baru kemudian ke kantor untuk belajar kasir."
+ },
+ {
+  "level": "n4",
+  "id": "86",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "映画館でアナウンスが流れています。映画は何時から始まりますか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "お待たせいたしました。十時十分の映画は、機械の故障のため、始まるのが三十分遅れます。十時四十分から始まります。"
+   },
+   {
+    "speaker": 21,
+    "teks": "映画は何時から始まりますか。"
+   }
+  ],
+  "pilihan": [
+   "十時十分",
+   "十時四十分",
+   "十一時",
+   "十時三十分"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Karena mesin rusak, film yang seharusnya 10.10 mundur 30 menit menjadi pukul 10.40."
+ },
+ {
+  "level": "n4",
+  "id": "87",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "駅で外国人の女の人と男の人が話しています。女の人はこれから何に乗りますか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "すみません、お城へ行きたいんですが。"
+   },
+   {
+    "speaker": 52,
+    "teks": "お城ですか。ここから歩いて三十分ぐらいかかりますよ。"
+   },
+   {
+    "speaker": 8,
+    "teks": "ちょっと遠いですね。バスで行けますか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "はい、駅の前から五番のバスに乗ってください。"
+   },
+   {
+    "speaker": 2,
+    "teks": "女の人はこれから何に乗りますか。"
+   }
+  ],
+  "pilihan": [
+   "電車",
+   "タクシー",
+   "五番のバス",
+   "自転車"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Karena jalan kaki 30 menit terlalu jauh, ia naik bus nomor 5 dari depan stasiun."
+ },
+ {
+  "level": "n4",
+  "id": "88",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "店で店長と男の学生が話しています。男の学生は何曜日に働けますか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "何曜日に働けますか。"
+   },
+   {
+    "speaker": 12,
+    "teks": "月曜日と水曜日は授業があるので、火曜日と木曜日と金曜日なら働けます。"
+   },
+   {
+    "speaker": 29,
+    "teks": "週末は難しいですか。"
+   },
+   {
+    "speaker": 12,
+    "teks": "はい、週末はサークルがあります。"
+   },
+   {
+    "speaker": 2,
+    "teks": "男の学生は何曜日に働けますか。"
+   }
+  ],
+  "pilihan": [
+   "火曜日と木曜日と金曜日",
+   "月曜日と水曜日",
+   "土曜日と日曜日",
+   "毎日"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Senin dan Rabu ia ada kuliah, akhir pekan ada klub, sehingga hanya bisa bekerja Selasa, Kamis, dan Jumat."
+ },
+ {
+  "level": "n4",
+  "id": "89",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "店で女の人と店員が話しています。女の人はいくら払いますか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "このセーターは六千円ですね。"
+   },
+   {
+    "speaker": 11,
+    "teks": "はい。でも、今日は会員カードを見せると、二割引になります。"
+   },
+   {
+    "speaker": 8,
+    "teks": "会員カードなら持っています。"
+   },
+   {
+    "speaker": 11,
+    "teks": "では、四千八百円になります。"
+   },
+   {
+    "speaker": 2,
+    "teks": "女の人はいくら払いますか。"
+   }
+  ],
+  "pilihan": [
+   "四千八百円",
+   "五千円",
+   "六千円",
+   "四千円"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Harga 6.000 yen didiskon 20% dengan kartu anggota menjadi 4.800 yen."
+ },
+ {
+  "level": "n4",
+  "id": "90",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "市役所で男の人と職員が話しています。男の人は何階へ行きますか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "引っ越しの手続きをしたいんですが。"
+   },
+   {
+    "speaker": 14,
+    "teks": "住民課ですね。二階にあります。エレベーターの右です。"
+   },
+   {
+    "speaker": 52,
+    "teks": "ありがとうございます。"
+   },
+   {
+    "speaker": 2,
+    "teks": "男の人は何階へ行きますか。"
+   }
+  ],
+  "pilihan": [
+   "一階",
+   "三階",
+   "二階",
+   "四階"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Bagian kependudukan (住民課) untuk urusan pindah rumah berada di lantai 2 (二階)."
+ },
+ {
+  "level": "n4",
+  "id": "91",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "ラジオで交通情報を言っています。高速道路は今どうなっていますか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "交通情報です。東名高速道路は、事故のため、東京方面で二十キロの渋滞になっています。車で行く方は、時間に余裕を持ってお出かけください。"
+   },
+   {
+    "speaker": 21,
+    "teks": "高速道路は今どうなっていますか。"
+   }
+  ],
+  "pilihan": [
+   "雨で通れない",
+   "渋滞している",
+   "工事で止まっている",
+   "空いている"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Karena kecelakaan, jalan tol mengalami kemacetan (渋滞) sepanjang 20 km ke arah Tokyo."
+ },
+ {
+  "level": "n4",
+  "id": "92",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "おもちゃ屋で父と子どもが話しています。子どもは何を買ってもらいますか。"
+   },
+   {
+    "speaker": 3,
+    "teks": "パパ、このロボットがほしい！"
+   },
+   {
+    "speaker": 52,
+    "teks": "誕生日にはまだ早いよ。今日は小さいおもちゃにしなさい。"
+   },
+   {
+    "speaker": 3,
+    "teks": "じゃあ、このブロックでもいい？"
+   },
+   {
+    "speaker": 52,
+    "teks": "うん、それならいいよ。"
+   },
+   {
+    "speaker": 2,
+    "teks": "子どもは何を買ってもらいますか。"
+   }
+  ],
+  "pilihan": [
+   "ロボット",
+   "自転車",
+   "ゲーム",
+   "ブロック"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Robot ditolak karena belum waktunya ulang tahun; ayah menyetujui balok susun (ブロック)."
+ },
+ {
+  "level": "n4",
+  "id": "93",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "学校で女の学生と男の学生が話しています。二人は文化祭で何を売りますか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "文化祭で何を売る？"
+   },
+   {
+    "speaker": 12,
+    "teks": "たこ焼きはどう？"
+   },
+   {
+    "speaker": 8,
+    "teks": "去年もたこ焼きだったから、今年はクレープにしようよ。"
+   },
+   {
+    "speaker": 12,
+    "teks": "いいね。じゃあ、材料を買いに行こう。"
+   },
+   {
+    "speaker": 2,
+    "teks": "二人は文化祭で何を売りますか。"
+   }
+  ],
+  "pilihan": [
+   "たこ焼き",
+   "ジュース",
+   "クレープ",
+   "アイスクリーム"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Takoyaki sudah dijual tahun lalu, sehingga tahun ini mereka memilih krep (クレープ)."
+ },
+ {
+  "level": "n4",
+  "id": "94",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "会社で男の人と女の人が話しています。女の人は鍵をどこに忘れたかもしれませんか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "鍵が見つからないんです。"
+   },
+   {
+    "speaker": 11,
+    "teks": "机の上は見ましたか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "はい、見ました。かばんの中も見ましたが、ありませんでした。"
+   },
+   {
+    "speaker": 11,
+    "teks": "昼ごはんのとき、レストランに行きましたね。そこに忘れたんじゃないですか。"
+   },
+   {
+    "speaker": 2,
+    "teks": "女の人は鍵をどこに忘れたかもしれませんか。"
+   }
+  ],
+  "pilihan": [
+   "机の上",
+   "レストラン",
+   "かばんの中",
+   "電車の中"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Meja dan tas sudah dicek, sehingga rekan menduga kunci tertinggal di restoran tempat makan siang."
+ },
+ {
+  "level": "n4",
+  "id": "95",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "学校で先生が話しています。学生は火曜日の朝、何をしてはいけませんか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "来週の火曜日は、健康診断があります。朝ごはんを食べないで、学校に来てください。水を飲むのはいいですが、ジュースはだめです。"
+   },
+   {
+    "speaker": 21,
+    "teks": "学生は火曜日の朝、何をしてはいけませんか。"
+   }
+  ],
+  "pilihan": [
+   "朝ごはんを食べる",
+   "水を飲む",
+   "学校に来る",
+   "健康診断を受ける"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Untuk pemeriksaan kesehatan, murid tidak boleh sarapan (朝ごはんを食べないで). Minum air putih diperbolehkan."
+ },
+ {
+  "level": "n4",
+  "id": "96",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "家の前で隣の人と女の人が話しています。女の人は何をもらいましたか。"
+   },
+   {
+    "speaker": 16,
+    "teks": "これ、田舎から送ってきたりんごです。よかったら、どうぞ。"
+   },
+   {
+    "speaker": 14,
+    "teks": "わあ、ありがとうございます。でも、いいんですか。"
+   },
+   {
+    "speaker": 16,
+    "teks": "たくさんあるので、遠慮しないでください。"
+   },
+   {
+    "speaker": 14,
+    "teks": "では、いただきます。今度、お礼にお菓子を持って行きますね。"
+   },
+   {
+    "speaker": 2,
+    "teks": "女の人は何をもらいましたか。"
+   }
+  ],
+  "pilihan": [
+   "お菓子",
+   "お金",
+   "みかん",
+   "りんご"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Ia menerima apel (りんご) kiriman dari kampung. Kue akan ia bawa nanti sebagai balasan."
+ },
+ {
+  "level": "n4",
+  "id": "97",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "病院で女の人と看護師が話しています。女の人は何時までに受付に来なければなりませんか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "検査の予約は何時ですか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "午前十時です。でも、検査の前は何も食べてはいけません。九時半までに受付に来てください。"
+   },
+   {
+    "speaker": 8,
+    "teks": "わかりました。水も飲まないほうがいいですか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "水は飲んでもいいですよ。"
+   },
+   {
+    "speaker": 2,
+    "teks": "女の人は何時までに受付に来なければなりませんか。"
+   }
+  ],
+  "pilihan": [
+   "九時",
+   "十時",
+   "十時半",
+   "九時半"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Pemeriksaan pukul 10.00, tetapi pasien harus tiba di resepsionis paling lambat pukul 9.30."
+ },
+ {
+  "level": "n4",
+  "id": "98",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "学校の前で先生と学生が話しています。学生はなぜ遅れましたか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "今日は十分遅れたね。どうしたの。"
+   },
+   {
+    "speaker": 12,
+    "teks": "電車が止まってしまったんです。"
+   },
+   {
+    "speaker": 52,
+    "teks": "そうか。でも、次からは連絡してください。"
+   },
+   {
+    "speaker": 12,
+    "teks": "はい、すみません。"
+   },
+   {
+    "speaker": 2,
+    "teks": "学生はなぜ遅れましたか。"
+   }
+  ],
+  "pilihan": [
+   "電車が止まったから",
+   "寝坊したから",
+   "忘れ物をしたから",
+   "道に迷ったから"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Siswa terlambat 10 menit karena kereta berhenti (電車が止まってしまった)."
+ },
+ {
+  "level": "n4",
+  "id": "99",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "ショッピングセンターでアナウンスが流れています。タオルがもらえるのはどんな人ですか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "本日は感謝祭です。三千円以上お買い物をしたお客様に、かわいいタオルをプレゼントいたします。タオルはレジで、レシートと交換です。"
+   },
+   {
+    "speaker": 21,
+    "teks": "タオルがもらえるのはどんな人ですか。"
+   }
+  ],
+  "pilihan": [
+   "初めて来た人",
+   "三千円以上買った人",
+   "レシートをなくした人",
+   "子どもと来た人"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Pelanggan yang berbelanja 3.000 yen atau lebih mendapat handuk, dengan menukarkan struk di kasir."
+ },
+ {
+  "level": "n4",
+  "id": "100",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "会社で男の人と女の人が話しています。二人は昼ごはんをどこで食べますか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "昼ごはん、どこで食べる？"
+   },
+   {
+    "speaker": 14,
+    "teks": "駅の前のラーメン屋は？"
+   },
+   {
+    "speaker": 11,
+    "teks": "あそこは今日休みだよ。"
+   },
+   {
+    "speaker": 14,
+    "teks": "じゃあ、会社の隣のカレー屋にしましょう。"
+   },
+   {
+    "speaker": 2,
+    "teks": "二人は昼ごはんをどこで食べますか。"
+   }
+  ],
+  "pilihan": [
+   "駅の前のラーメン屋",
+   "会社の食堂",
+   "会社の隣のカレー屋",
+   "コンビニ"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Kedai ramen tutup hari ini, jadi mereka makan di kedai kari sebelah kantor."
+ },
+ {
+  "level": "n4",
+  "id": "101",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "美容院で女の人と店の人が話しています。女の人は何時に予約しますか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "土曜日にカットをお願いしたいんですが。"
+   },
+   {
+    "speaker": 14,
+    "teks": "土曜日は十時と一時と四時が空いています。"
+   },
+   {
+    "speaker": 8,
+    "teks": "午前は用事があるので、午後の早いほうでお願いします。"
+   },
+   {
+    "speaker": 14,
+    "teks": "では、一時ですね。"
+   },
+   {
+    "speaker": 2,
+    "teks": "女の人は何時に予約しますか。"
+   }
+  ],
+  "pilihan": [
+   "十時",
+   "四時",
+   "一時",
+   "三時"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Pagi ia ada urusan, jadi memilih jam siang yang paling awal, yaitu pukul 1."
+ },
+ {
+  "level": "n4",
+  "id": "102",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "家で父と息子が話しています。息子は何を手伝いますか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "今日は車を洗うから、手伝ってくれないか。"
+   },
+   {
+    "speaker": 12,
+    "teks": "いいよ。バケツと水を用意すればいい？"
+   },
+   {
+    "speaker": 52,
+    "teks": "ああ。洗ったあとは、拭くのを頼む。"
+   },
+   {
+    "speaker": 12,
+    "teks": "わかった。"
+   },
+   {
+    "speaker": 2,
+    "teks": "息子は何を手伝いますか。"
+   }
+  ],
+  "pilihan": [
+   "バケツを用意して車を拭く",
+   "庭の掃除をする",
+   "車で買い物に行く",
+   "車を運転する"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Anak menyiapkan ember dan air, lalu mengelap mobil setelah dicuci ayahnya."
+ },
+ {
+  "level": "n4",
+  "id": "103",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "病院でアナウンスが流れています。山田さんは何をしなければなりませんか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "内科でお待ちの山田太郎さん。診察の準備ができました。二番の部屋にお入りください。"
+   },
+   {
+    "speaker": 21,
+    "teks": "山田さんは何をしなければなりませんか。"
+   }
+  ],
+  "pilihan": [
+   "受付で会計をする",
+   "薬局へ行く",
+   "内科の前で待つ",
+   "二番の部屋に入る"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Persiapan pemeriksaan sudah selesai, sehingga Yamada diminta masuk ke ruang nomor 2."
+ },
+ {
+  "level": "n4",
+  "id": "104",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "駅で女の学生と男の学生が話しています。二人は何の映画を見ますか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "今日は何の映画を見る？恋愛の映画か、アニメか。"
+   },
+   {
+    "speaker": 12,
+    "teks": "僕、恋愛の映画はあまり好きじゃないんだ。"
+   },
+   {
+    "speaker": 8,
+    "teks": "じゃあ、アニメにしよう。"
+   },
+   {
+    "speaker": 12,
+    "teks": "うん、それなら楽しめそうだ。"
+   },
+   {
+    "speaker": 2,
+    "teks": "二人は何の映画を見ますか。"
+   }
+  ],
+  "pilihan": [
+   "恋愛の映画",
+   "アニメ",
+   "コメディー",
+   "ホラー映画"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Karena si laki-laki kurang suka film romantis, mereka memilih anime."
+ },
+ {
+  "level": "n4",
+  "id": "105",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "スーパーで夫と妻が話しています。夫は何を買いますか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "牛乳と卵を買ってきてくれる？私は野菜を見てくるわ。"
+   },
+   {
+    "speaker": 52,
+    "teks": "牛乳は一本でいい？"
+   },
+   {
+    "speaker": 29,
+    "teks": "二本お願い。卵は一パックでいいわ。"
+   },
+   {
+    "speaker": 52,
+    "teks": "わかった。"
+   },
+   {
+    "speaker": 2,
+    "teks": "夫は何を買いますか。"
+   }
+  ],
+  "pilihan": [
+   "牛乳一本と卵",
+   "牛乳二本と卵一パック",
+   "牛乳二本と野菜",
+   "卵二パックと野菜"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Suami membeli susu 2 botol dan telur 1 pak. Sayur dibeli oleh istri."
+ },
+ {
+  "level": "n4",
+  "id": "106",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "電車の中で車掌が話しています。中央駅でお客さんは何ができますか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "まもなく、中央駅に到着します。この駅で、新幹線にお乗り換えができます。お乗り換えのお客様は、お忘れ物のないようにお降りください。"
+   },
+   {
+    "speaker": 21,
+    "teks": "中央駅でお客さんは何ができますか。"
+   }
+  ],
+  "pilihan": [
+   "バスに乗り換える",
+   "飛行機に乗る",
+   "地下鉄に乗り換える",
+   "新幹線に乗り換える"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Di Stasiun Chuo penumpang dapat berpindah ke shinkansen (新幹線にお乗り換えができます)."
+ },
+ {
+  "level": "n4",
+  "id": "107",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "会社で女の人二人が話しています。二人は土曜日に何をしますか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "週末、一緒に買い物に行かない？"
+   },
+   {
+    "speaker": 8,
+    "teks": "ごめん、日曜日は用事があるの。土曜日なら大丈夫。"
+   },
+   {
+    "speaker": 14,
+    "teks": "じゃあ、土曜日の十一時に駅で会いましょう。"
+   },
+   {
+    "speaker": 8,
+    "teks": "うん、わかった。"
+   },
+   {
+    "speaker": 2,
+    "teks": "二人は土曜日に何をしますか。"
+   }
+  ],
+  "pilihan": [
+   "買い物に行く",
+   "映画を見る",
+   "旅行に行く",
+   "勉強する"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Mereka bertemu hari Sabtu pukul 11 di stasiun untuk berbelanja."
+ },
+ {
+  "level": "n4",
+  "id": "108",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "学校で先生と学生が話しています。先生は学生に何を勧めましたか。"
+   },
+   {
+    "speaker": 12,
+    "teks": "先生、日本語が上手になるには、どうしたらいいですか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "毎日、日本語のニュースを聞くといいですよ。"
+   },
+   {
+    "speaker": 12,
+    "teks": "難しそうですね。"
+   },
+   {
+    "speaker": 52,
+    "teks": "最初は短いニュースから始めるといいですよ。"
+   },
+   {
+    "speaker": 2,
+    "teks": "先生は学生に何を勧めましたか。"
+   }
+  ],
+  "pilihan": [
+   "日本に留学すること",
+   "辞書を買うこと",
+   "短いニュースを聞くこと",
+   "毎日漢字を書くこと"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Guru menyarankan mendengarkan berita bahasa Jepang, dimulai dari berita yang pendek."
+ },
+ {
+  "level": "n4",
+  "id": "109",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "家で母と子どもが話しています。子どもは何を家から持って行きますか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "明日、学校に何か持って行くものはある？"
+   },
+   {
+    "speaker": 3,
+    "teks": "習字の道具を持って行かなきゃ。"
+   },
+   {
+    "speaker": 29,
+    "teks": "筆と墨は持っているけど、紙はあるの？"
+   },
+   {
+    "speaker": 3,
+    "teks": "紙は学校で買うから大丈夫。"
+   },
+   {
+    "speaker": 2,
+    "teks": "子どもは何を家から持って行きますか。"
+   }
+  ],
+  "pilihan": [
+   "筆と墨",
+   "紙",
+   "本",
+   "お金"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Kertas dibeli di sekolah, sehingga yang dibawa dari rumah hanya kuas dan tinta (筆と墨)."
+ },
+ {
+  "level": "n4",
+  "id": "110",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "店で店長が店員に話しています。店員は今日、何をしなければなりませんか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "みなさん、おはようございます。今日は、新しい商品が届きます。午前中に、倉庫から店に運んで、棚に並べてください。お客様が来る前に終わらせておきましょう。"
+   },
+   {
+    "speaker": 21,
+    "teks": "店員は今日、何をしなければなりませんか。"
+   }
+  ],
+  "pilihan": [
+   "倉庫を掃除する",
+   "お客様に挨拶する",
+   "新しい商品を棚に並べる",
+   "商品を注文する"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Karyawan harus membawa barang baru dari gudang dan menatanya di rak sebelum pelanggan datang."
+ },
+ {
+  "level": "n4",
+  "id": "111",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "旅行会社で男の人と店員が話しています。男の人はどこへ行きますか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "来月、家族で温泉に行きたいんですが。"
+   },
+   {
+    "speaker": 11,
+    "teks": "箱根と草津があります。箱根は近いですが、人が多いです。"
+   },
+   {
+    "speaker": 52,
+    "teks": "静かなところがいいので、草津にします。"
+   },
+   {
+    "speaker": 11,
+    "teks": "かしこまりました。"
+   },
+   {
+    "speaker": 2,
+    "teks": "男の人はどこへ行きますか。"
+   }
+  ],
+  "pilihan": [
+   "箱根",
+   "草津",
+   "北海道",
+   "沖縄"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Ia ingin tempat yang tenang sehingga memilih Kusatsu (草津), bukan Hakone yang ramai."
+ },
+ {
+  "level": "n4",
+  "id": "112",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "カフェで男の人と女の人が話しています。女の人は何を飲みますか。"
+   },
+   {
+    "speaker": 12,
+    "teks": "何にする？僕はコーヒー。"
+   },
+   {
+    "speaker": 8,
+    "teks": "私、コーヒーを飲むと夜寝られなくなるの。"
+   },
+   {
+    "speaker": 12,
+    "teks": "じゃあ、紅茶はどう？"
+   },
+   {
+    "speaker": 8,
+    "teks": "ううん、今日は寒いから、温かいココアにするわ。"
+   },
+   {
+    "speaker": 2,
+    "teks": "女の人は何を飲みますか。"
+   }
+  ],
+  "pilihan": [
+   "コーヒー",
+   "紅茶",
+   "ジュース",
+   "ココア"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Ia tidak minum kopi, menolak teh, dan memilih kokoa panas (ココア) karena cuaca dingin."
+ },
+ {
+  "level": "n4",
+  "id": "113",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "電車の中でアナウンスが流れています。電車の中でしてはいけないことは何ですか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "お客様にお願いいたします。電車の中では、携帯電話で話さないでください。メールやインターネットはお使いになれます。また、周りの人のために、音楽は小さい音で聞いてください。"
+   },
+   {
+    "speaker": 21,
+    "teks": "電車の中でしてはいけないことは何ですか。"
+   }
+  ],
+  "pilihan": [
+   "メールを送ること",
+   "音楽を聞くこと",
+   "インターネットを見ること",
+   "電話で話すこと"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Dilarang berbicara lewat telepon di kereta. Email, internet, dan musik (volume kecil) boleh."
+ },
+ {
+  "level": "n4",
+  "id": "114",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "会社で男の人と女の人が話しています。男の人はなぜ今日残業しますか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "今日は早く帰れそうですか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "いいえ、明日お客さんが来るので、資料を作らなければなりません。"
+   },
+   {
+    "speaker": 14,
+    "teks": "大変ですね。手伝いましょうか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "ありがとう。でも、もうすぐ終わるから大丈夫です。"
+   },
+   {
+    "speaker": 2,
+    "teks": "男の人はなぜ今日残業しますか。"
+   }
+  ],
+  "pilihan": [
+   "会議があるから",
+   "明日お客さんが来るから",
+   "部長に頼まれたから",
+   "資料をなくしたから"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Besok ada tamu, sehingga ia harus membuat dokumen dan lembur hari ini."
+ },
+ {
+  "level": "n4",
+  "id": "115",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "家で姉と妹が話しています。妹はどのケーキを食べますか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "冷蔵庫にチョコレートケーキとイチゴのケーキがあるよ。"
+   },
+   {
+    "speaker": 3,
+    "teks": "私、イチゴのケーキがいい。"
+   },
+   {
+    "speaker": 14,
+    "teks": "じゃあ、私はチョコレートケーキにするね。"
+   },
+   {
+    "speaker": 2,
+    "teks": "妹はどのケーキを食べますか。"
+   }
+  ],
+  "pilihan": [
+   "チョコレートケーキ",
+   "どちらも食べない",
+   "イチゴのケーキ",
+   "チーズケーキ"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Adik memilih kue stroberi (イチゴのケーキ), sementara kakak memilih kue cokelat."
+ },
+ {
+  "level": "n4",
+  "id": "116",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "駅で男の人と駅員が話しています。男の人はいくら入れたいですか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "この券売機で、カードにお金を入れられますか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "はい、千円からです。"
+   },
+   {
+    "speaker": 52,
+    "teks": "三千円入れたいんですが、使い方を教えてください。"
+   },
+   {
+    "speaker": 11,
+    "teks": "カードを入れて、金額のボタンを押して、お金を入れてください。"
+   },
+   {
+    "speaker": 2,
+    "teks": "男の人はいくら入れたいですか。"
+   }
+  ],
+  "pilihan": [
+   "三千円",
+   "千円",
+   "五千円",
+   "二千円"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Ia ingin mengisi saldo kartu sebesar 3.000 yen (三千円)."
+ },
+ {
+  "level": "n4",
+  "id": "117",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "先生が学生に話しています。夏休みの宿題はどれですか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "夏休みの宿題を言います。絵日記を毎日書いてください。それから、八月の最後の日に、プールに来て、水泳のテストを受けてください。"
+   },
+   {
+    "speaker": 21,
+    "teks": "夏休みの宿題はどれですか。"
+   }
+  ],
+  "pilihan": [
+   "水泳のテスト",
+   "旅行の計画",
+   "絵日記を毎日書く",
+   "漢字の練習"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Pekerjaan rumah liburan musim panas adalah menulis buku harian bergambar setiap hari (絵日記を毎日書く)."
+ },
+ {
+  "level": "n4",
+  "id": "118",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "学校で男の学生と女の学生が話しています。女の学生はなぜ元気がありませんか。"
+   },
+   {
+    "speaker": 12,
+    "teks": "今日は元気がないね。どうしたの。"
+   },
+   {
+    "speaker": 8,
+    "teks": "昨日、大切な時計をなくしてしまったの。"
+   },
+   {
+    "speaker": 12,
+    "teks": "それは大変だ。どこでなくしたの？"
+   },
+   {
+    "speaker": 8,
+    "teks": "わからない。学校に来る途中かもしれない。"
+   },
+   {
+    "speaker": 2,
+    "teks": "女の学生はなぜ元気がありませんか。"
+   }
+  ],
+  "pilihan": [
+   "試験が悪かったから",
+   "風邪を引いたから",
+   "友達とけんかしたから",
+   "時計をなくしたから"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Ia kehilangan jam tangan yang berharga (大切な時計をなくした)."
+ },
+ {
+  "level": "n4",
+  "id": "119",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "会社で男の人と受付の人が話しています。男の人はどこで待ちますか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "午後二時に山田部長と約束があるんですが。"
+   },
+   {
+    "speaker": 14,
+    "teks": "佐藤様ですね。部長は今会議中なので、少しお待ちください。"
+   },
+   {
+    "speaker": 52,
+    "teks": "どこで待てばいいですか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "二階の応接室でお待ちください。"
+   },
+   {
+    "speaker": 2,
+    "teks": "男の人はどこで待ちますか。"
+   }
+  ],
+  "pilihan": [
+   "一階のロビー",
+   "二階の応接室",
+   "会議室",
+   "部長の部屋"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Karena direktur sedang rapat, tamu diminta menunggu di ruang tamu lantai 2 (二階の応接室)."
+ },
+ {
+  "level": "n4",
+  "id": "120",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "市役所からのお知らせが流れています。明日、何が使えなくなりますか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "市役所からお知らせします。明日の午前九時から午後三時まで、工事のため、水道が使えなくなります。今日のうちに、水をためておいてください。"
+   },
+   {
+    "speaker": 21,
+    "teks": "明日、何が使えなくなりますか。"
+   }
+  ],
+  "pilihan": [
+   "水道",
+   "電気",
+   "ガス",
+   "電話"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Besok pukul 9–15 saluran air (水道) tidak bisa dipakai karena ada pekerjaan konstruksi."
+ },
+ {
+  "level": "n4",
+  "id": "121",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "店で女の人と店員が話しています。女の人はどうして店に来ましたか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "昨日このシャツを買ったんですが、小さくて着られないんです。"
+   },
+   {
+    "speaker": 11,
+    "teks": "レシートはお持ちですか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "はい、持っています。"
+   },
+   {
+    "speaker": 11,
+    "teks": "それでは、交換か返金ができますよ。"
+   },
+   {
+    "speaker": 2,
+    "teks": "女の人はどうして店に来ましたか。"
+   }
+  ],
+  "pilihan": [
+   "シャツを交換したいから",
+   "新しいシャツを見たいから",
+   "レシートをなくしたから",
+   "シャツが高いから"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Kemeja yang dibeli kekecilan sehingga ia datang untuk menukarnya."
+ },
+ {
+  "level": "n4",
+  "id": "122",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "家で父と娘が話しています。娘はこれから毎日何時間ピアノを練習しますか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "ピアノのコンクールはいつ？"
+   },
+   {
+    "speaker": 3,
+    "teks": "来月だよ。毎日一時間練習しているけど、もう少し増やしたい。"
+   },
+   {
+    "speaker": 52,
+    "teks": "学校の宿題もあるから、三十分だけ増やしなさい。"
+   },
+   {
+    "speaker": 3,
+    "teks": "うん、そうする。"
+   },
+   {
+    "speaker": 2,
+    "teks": "娘はこれから毎日何時間ピアノを練習しますか。"
+   }
+  ],
+  "pilihan": [
+   "一時間",
+   "一時間半",
+   "二時間",
+   "三十分"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Latihan biasa 1 jam ditambah 30 menit, sehingga menjadi 1,5 jam (一時間半)."
+ },
+ {
+  "level": "n4",
+  "id": "123",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "会社で女の人二人が話しています。後の女の人は普段何で会社に来ますか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "毎朝、電車で来ているの？"
+   },
+   {
+    "speaker": 8,
+    "teks": "前は電車だったけど、満員で疲れるから、今は自転車で来ているよ。"
+   },
+   {
+    "speaker": 14,
+    "teks": "いいね。私もそうしようかな。"
+   },
+   {
+    "speaker": 8,
+    "teks": "雨の日はバスにしているけどね。"
+   },
+   {
+    "speaker": 2,
+    "teks": "後の女の人は普段何で会社に来ますか。"
+   }
+  ],
+  "pilihan": [
+   "電車",
+   "バス",
+   "車",
+   "自転車"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Biasanya ia naik sepeda (自転車); naik bus hanya saat hujan."
+ },
+ {
+  "level": "n4",
+  "id": "124",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "会社で社長が話しています。社長が来年する予定のことは何ですか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "みなさん、一年間ありがとうございました。来年は、新しい店を三つ作る予定です。そのために、みなさんで協力して、お客様のために頑張りましょう。"
+   },
+   {
+    "speaker": 21,
+    "teks": "社長が来年する予定のことは何ですか。"
+   }
+  ],
+  "pilihan": [
+   "会社をやめること",
+   "社員を減らすこと",
+   "新しい店を作ること",
+   "海外へ旅行すること"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Direktur berencana membuka tiga toko baru tahun depan."
+ },
+ {
+  "level": "n4",
+  "id": "125",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "学校で先生と学生が話しています。学生はいつテストを受けますか。"
+   },
+   {
+    "speaker": 12,
+    "teks": "先生、明日のテストですが、病院に行かなければならなくて、受けられません。"
+   },
+   {
+    "speaker": 29,
+    "teks": "そうですか。それでは、来週の月曜日に受けてもいいですよ。"
+   },
+   {
+    "speaker": 12,
+    "teks": "ありがとうございます。月曜日に受けます。"
+   },
+   {
+    "speaker": 2,
+    "teks": "学生はいつテストを受けますか。"
+   }
+  ],
+  "pilihan": [
+   "明日受ける",
+   "受けない",
+   "病院で受ける",
+   "来週受ける"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Karena harus ke rumah sakit, ia mengikuti tes pada Senin minggu depan."
+ },
+ {
+  "level": "n4",
+  "id": "126",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "公園でおじいさんと孫が話しています。孫は何をしていますか。"
+   },
+   {
+    "speaker": 53,
+    "teks": "何を探しているんだい。"
+   },
+   {
+    "speaker": 3,
+    "teks": "昨日ここで落としたボールを探しているの。"
+   },
+   {
+    "speaker": 53,
+    "teks": "おじいちゃんも一緒に探そう。"
+   },
+   {
+    "speaker": 3,
+    "teks": "ありがとう。"
+   },
+   {
+    "speaker": 2,
+    "teks": "孫は何をしていますか。"
+   }
+  ],
+  "pilihan": [
+   "ボールを探している",
+   "犬と遊んでいる",
+   "花を見ている",
+   "友達を待っている"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Sang cucu sedang mencari bola yang ia jatuhkan kemarin."
+ },
+ {
+  "level": "n4",
+  "id": "127",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "デパートでアナウンスが流れています。白い車のお客さんは何をしなければなりませんか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "駐車場のお客様にお知らせいたします。白い車でお越しの方、車のライトがついたままになっております。ライトを消しに、お戻りください。"
+   },
+   {
+    "speaker": 21,
+    "teks": "白い車のお客さんは何をしなければなりませんか。"
+   }
+  ],
+  "pilihan": [
+   "車を動かす",
+   "店に入る",
+   "ライトを消しに戻る",
+   "車を洗う"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Lampu mobil putih masih menyala sehingga pemiliknya diminta kembali untuk mematikannya."
+ },
+ {
+  "level": "n4",
+  "id": "128",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "スーパーで男の人と女の人が話しています。女の人はなぜ肉を買いませんか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "今日は肉が安いよ。買わない？"
+   },
+   {
+    "speaker": 8,
+    "teks": "昨日、友達から肉をたくさんもらったの。"
+   },
+   {
+    "speaker": 11,
+    "teks": "そうか。じゃあ、魚にする？"
+   },
+   {
+    "speaker": 8,
+    "teks": "そうね。"
+   },
+   {
+    "speaker": 2,
+    "teks": "女の人はなぜ肉を買いませんか。"
+   }
+  ],
+  "pilihan": [
+   "肉が高いから",
+   "肉をもらったから",
+   "肉が嫌いだから",
+   "魚がほしいから"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Kemarin ia sudah diberi banyak daging oleh temannya."
+ },
+ {
+  "level": "n4",
+  "id": "129",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "学校で先生と学生が話しています。学生はどの部に入りますか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "部活は何に入るつもりですか。"
+   },
+   {
+    "speaker": 12,
+    "teks": "サッカー部に入りたかったんですが、足を怪我してしまいました。"
+   },
+   {
+    "speaker": 52,
+    "teks": "それなら、卓球部はどうですか。足をあまり使いませんよ。"
+   },
+   {
+    "speaker": 12,
+    "teks": "いいですね。卓球部に入ります。"
+   },
+   {
+    "speaker": 2,
+    "teks": "学生はどの部に入りますか。"
+   }
+  ],
+  "pilihan": [
+   "サッカー部",
+   "卓球部",
+   "野球部",
+   "水泳部"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Karena kakinya cedera, ia memilih klub tenis meja (卓球部)."
+ },
+ {
+  "level": "n4",
+  "id": "130",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "家で母と娘が話しています。娘は何を着て行きますか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "今日は寒いから、コートを着て行きなさい。"
+   },
+   {
+    "speaker": 14,
+    "teks": "でも、電車の中は暑いから、脱ぎやすいセーターにしようかな。"
+   },
+   {
+    "speaker": 29,
+    "teks": "そうね。それなら、薄いセーターに、マフラーをして行きなさい。"
+   },
+   {
+    "speaker": 2,
+    "teks": "娘は何を着て行きますか。"
+   }
+  ],
+  "pilihan": [
+   "コート",
+   "厚いセーター",
+   "薄いセーターとマフラー",
+   "マフラーだけ"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Ibu setuju ia memakai sweter tipis dan syal."
+ },
+ {
+  "level": "n4",
+  "id": "131",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "駅でアナウンスが流れています。特急に乗るお客さんは、何が必要ですか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "特急にご乗車のお客様は、乗車券のほかに、特急券が必要です。特急券は、改札の前の券売機でお買いください。"
+   },
+   {
+    "speaker": 21,
+    "teks": "特急に乗るお客さんは、何が必要ですか。"
+   }
+  ],
+  "pilihan": [
+   "特急券",
+   "パスポート",
+   "予約の電話",
+   "会員カード"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Selain tiket biasa, penumpang kereta ekspres khusus membutuhkan tiket ekspres (特急券)."
+ },
+ {
+  "level": "n4",
+  "id": "132",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "病院で女の人と医者が話しています。女の人は何をしてはいけませんか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "先生、頭が痛いんですが。"
+   },
+   {
+    "speaker": 52,
+    "teks": "熱はありませんね。疲れているのでしょう。"
+   },
+   {
+    "speaker": 8,
+    "teks": "仕事は休んだほうがいいですか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "いいえ、仕事はしてもいいですが、今日はお酒を飲まないでください。"
+   },
+   {
+    "speaker": 2,
+    "teks": "女の人は何をしてはいけませんか。"
+   }
+  ],
+  "pilihan": [
+   "仕事をする",
+   "薬を飲む",
+   "早く寝る",
+   "お酒を飲む"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Dokter melarang minum alkohol hari ini; bekerja masih boleh."
+ },
+ {
+  "level": "n4",
+  "id": "133",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "学校で男の学生と女の学生が話しています。二人は何を食べに行きますか。"
+   },
+   {
+    "speaker": 12,
+    "teks": "試験が終わったから、何か食べに行こうよ。"
+   },
+   {
+    "speaker": 8,
+    "teks": "ラーメンはどう？"
+   },
+   {
+    "speaker": 12,
+    "teks": "昨日ラーメンを食べたから、今日はカレーがいいな。"
+   },
+   {
+    "speaker": 8,
+    "teks": "いいよ、そうしよう。"
+   },
+   {
+    "speaker": 2,
+    "teks": "二人は何を食べに行きますか。"
+   }
+  ],
+  "pilihan": [
+   "ラーメン",
+   "うどん",
+   "カレー",
+   "寿司"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Kemarin sudah makan ramen, jadi hari ini mereka memilih kari."
+ },
+ {
+  "level": "n4",
+  "id": "134",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "ラジオで料理の先生が話しています。カレーを作るとき、最初に何をしますか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "今日はカレーを作りましょう。まず、野菜と肉を小さく切ります。次に、鍋で肉を炒めて、そのあと野菜を入れます。水を入れて、二十分煮てください。"
+   },
+   {
+    "speaker": 21,
+    "teks": "カレーを作るとき、最初に何をしますか。"
+   }
+  ],
+  "pilihan": [
+   "肉を炒める",
+   "野菜と肉を切る",
+   "水を入れる",
+   "野菜を煮る"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Langkah pertama adalah memotong kecil sayur dan daging."
+ },
+ {
+  "level": "n4",
+  "id": "135",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "会社で上司と女の人が話しています。女の人はいつ休みますか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "部長、来月の十日に休みをいただきたいんですが。"
+   },
+   {
+    "speaker": 52,
+    "teks": "十日は大事な会議があるから、十一日はどう？"
+   },
+   {
+    "speaker": 14,
+    "teks": "十一日なら大丈夫です。ありがとうございます。"
+   },
+   {
+    "speaker": 2,
+    "teks": "女の人はいつ休みますか。"
+   }
+  ],
+  "pilihan": [
+   "十一日",
+   "十日",
+   "九日",
+   "十二日"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Tanggal 10 ada rapat penting, jadi ia libur pada tanggal 11."
+ },
+ {
+  "level": "n4",
+  "id": "136",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "コンビニで女の人と店員が話しています。女の人は何を送りますか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "この荷物を送りたいんですが。"
+   },
+   {
+    "speaker": 11,
+    "teks": "宅配便ですね。中は何ですか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "割れやすいコップです。"
+   },
+   {
+    "speaker": 11,
+    "teks": "それでは、割れ物のシールを貼りますね。"
+   },
+   {
+    "speaker": 2,
+    "teks": "女の人は何を送りますか。"
+   }
+  ],
+  "pilihan": [
+   "本",
+   "服",
+   "お菓子",
+   "コップ"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Isi paketnya adalah gelas yang mudah pecah (割れやすいコップ)."
+ },
+ {
+  "level": "n4",
+  "id": "137",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "学校で先生と学生が話しています。学生は何をしなければなりませんか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "来週の遠足の申し込みの紙を、まだもらっていませんね。"
+   },
+   {
+    "speaker": 12,
+    "teks": "すみません、家に忘れてしまいました。"
+   },
+   {
+    "speaker": 29,
+    "teks": "明日までに、お母さんにサインをしてもらって、持って来てください。"
+   },
+   {
+    "speaker": 12,
+    "teks": "はい、わかりました。"
+   },
+   {
+    "speaker": 2,
+    "teks": "学生は何をしなければなりませんか。"
+   }
+  ],
+  "pilihan": [
+   "お母さんにサインをもらう",
+   "遠足に行く",
+   "先生に電話する",
+   "お金を払う"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Siswa harus meminta tanda tangan ibunya pada formulir lalu membawanya besok."
+ },
+ {
+  "level": "n4",
+  "id": "138",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "店でアナウンスが流れています。この店は何のセールをしていますか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "当店は、今月の末で閉店いたします。閉店セールとして、すべての商品を半額にいたします。この機会に、ぜひお買い物をお楽しみください。"
+   },
+   {
+    "speaker": 21,
+    "teks": "この店は何のセールをしていますか。"
+   }
+  ],
+  "pilihan": [
+   "新しい商品のセール",
+   "夏のセール",
+   "誕生日セール",
+   "閉店セール"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Toko akan tutup akhir bulan, sehingga semua barang didiskon setengah harga dalam obral penutupan (閉店セール)."
+ },
+ {
+  "level": "n4",
+  "id": "139",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "家で夫と妻が話しています。夫は何を買って帰りますか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "今日、帰りにパンを買ってきてくれる？"
+   },
+   {
+    "speaker": 52,
+    "teks": "いいよ。食パンでいい？"
+   },
+   {
+    "speaker": 29,
+    "teks": "食パンは昨日買ったから、フランスパンをお願い。"
+   },
+   {
+    "speaker": 52,
+    "teks": "わかった。"
+   },
+   {
+    "speaker": 2,
+    "teks": "夫は何を買って帰りますか。"
+   }
+  ],
+  "pilihan": [
+   "食パン",
+   "ケーキ",
+   "フランスパン",
+   "牛乳"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Roti tawar sudah dibeli kemarin, jadi suami membeli roti Prancis (フランスパン)."
+ },
+ {
+  "level": "n4",
+  "id": "140",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "学校で男の学生と女の学生が話しています。今のところ、テストは何曜日ですか。"
+   },
+   {
+    "speaker": 12,
+    "teks": "来週、日本語のテストがあるよね。何曜日だっけ？"
+   },
+   {
+    "speaker": 8,
+    "teks": "水曜日だよ。でも、木曜日に変わるかもしれないって先生が言っていたよ。"
+   },
+   {
+    "speaker": 12,
+    "teks": "そうなんだ。もう一度先生に聞こう。"
+   },
+   {
+    "speaker": 2,
+    "teks": "今のところ、テストは何曜日ですか。"
+   }
+  ],
+  "pilihan": [
+   "火曜日",
+   "水曜日",
+   "木曜日",
+   "金曜日"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Untuk saat ini tes dijadwalkan hari Rabu, walaupun mungkin diganti Kamis."
+ },
+ {
+  "level": "n4",
+  "id": "141",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "留守番電話にメッセージが入っています。明日、何を持って行かなければなりませんか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "田中さん、歯医者の「さくら」です。明日の午後三時の予約の確認です。保険証と診察券を忘れずに持って来てください。"
+   },
+   {
+    "speaker": 21,
+    "teks": "明日、何を持って行かなければなりませんか。"
+   }
+  ],
+  "pilihan": [
+   "お金と本",
+   "保険証と診察券",
+   "薬と傘",
+   "手帳と鍵"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Pasien diminta membawa kartu asuransi (保険証) dan kartu pasien (診察券)."
+ },
+ {
+  "level": "n4",
+  "id": "142",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "駅でおじいさんと高校生が話しています。おじいさんは高校生に何をしてあげましたか。"
+   },
+   {
+    "speaker": 53,
+    "teks": "君、重そうな荷物だね。持ってあげよう。"
+   },
+   {
+    "speaker": 12,
+    "teks": "ありがとうございます。助かります。"
+   },
+   {
+    "speaker": 53,
+    "teks": "駅まで行くのかい。"
+   },
+   {
+    "speaker": 12,
+    "teks": "はい。一緒に行ってくれてありがとうございます。"
+   },
+   {
+    "speaker": 2,
+    "teks": "おじいさんは高校生に何をしてあげましたか。"
+   }
+  ],
+  "pilihan": [
+   "荷物を持ってあげた",
+   "道を教えた",
+   "お金を貸した",
+   "電車の切符を買った"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Sang kakek membantu membawakan barang bawaan siswa yang tampak berat."
+ },
+ {
+  "level": "n4",
+  "id": "143",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "学校で先生と学生が話しています。学生はなぜ先生に注意されましたか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "廊下を走ってはいけませんよ。"
+   },
+   {
+    "speaker": 12,
+    "teks": "すみません、授業に遅れそうだったので。"
+   },
+   {
+    "speaker": 29,
+    "teks": "遅れてもいいから、危ないので歩いてください。"
+   },
+   {
+    "speaker": 12,
+    "teks": "はい、気をつけます。"
+   },
+   {
+    "speaker": 2,
+    "teks": "学生はなぜ先生に注意されましたか。"
+   }
+  ],
+  "pilihan": [
+   "授業に遅れたから",
+   "大きな声で話したから",
+   "宿題を忘れたから",
+   "廊下を走ったから"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Siswa ditegur karena berlari di koridor (廊下を走った)."
+ },
+ {
+  "level": "n4",
+  "id": "144",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "会社で男の人と女の人が話しています。二人は何時にお客さんを迎えに行きますか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "お客さんは二時に着くそうですね。"
+   },
+   {
+    "speaker": 14,
+    "teks": "空港まで一時間かかるから、一時に出ましょう。"
+   },
+   {
+    "speaker": 11,
+    "teks": "渋滞があるかもしれないので、十二時半に出ませんか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "そうね。そのほうが安心ね。"
+   },
+   {
+    "speaker": 2,
+    "teks": "二人は何時に会社を出ますか。"
+   }
+  ],
+  "pilihan": [
+   "二時",
+   "一時",
+   "十二時半",
+   "十二時"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Mereka berangkat pukul 12.30 untuk berjaga-jaga jika terjadi kemacetan."
+ },
+ {
+  "level": "n4",
+  "id": "145",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "天気予報を聞いています。土曜日の天気はどうなりますか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "週末の天気です。土曜日は一日中、雨が降るでしょう。日曜日は朝は曇りですが、午後から晴れるでしょう。傘を忘れないでください。"
+   },
+   {
+    "speaker": 21,
+    "teks": "土曜日の天気はどうなりますか。"
+   }
+  ],
+  "pilihan": [
+   "晴れ",
+   "曇り",
+   "雪",
+   "雨"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Sabtu hujan sepanjang hari (一日中雨). Minggu pagi berawan lalu cerah."
+ },
+ {
+  "level": "n4",
+  "id": "146",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "家で姉と妹が話しています。妹は今日、何を借りましたか。"
+   },
+   {
+    "speaker": 3,
+    "teks": "お姉ちゃん、このペン、借りてもいい？"
+   },
+   {
+    "speaker": 14,
+    "teks": "いいけど、使ったら、ちゃんと返してね。"
+   },
+   {
+    "speaker": 3,
+    "teks": "昨日の本はもう読んだから、あとで返すね。"
+   },
+   {
+    "speaker": 14,
+    "teks": "ありがとう。"
+   },
+   {
+    "speaker": 2,
+    "teks": "妹は今日、何を借りましたか。"
+   }
+  ],
+  "pilihan": [
+   "本",
+   "辞書",
+   "ペン",
+   "ノート"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Hari ini adik meminjam pulpen (ペン). Buku dipinjam kemarin dan akan dikembalikan."
+ },
+ {
+  "level": "n4",
+  "id": "147",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "ホテルで男の人と受付の人が話しています。男の人はこれからどうしますか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "部屋の鍵をなくしてしまったんですが。"
+   },
+   {
+    "speaker": 14,
+    "teks": "部屋番号を教えてください。"
+   },
+   {
+    "speaker": 52,
+    "teks": "五〇三号室です。"
+   },
+   {
+    "speaker": 14,
+    "teks": "新しい鍵を作りますので、パスポートを見せてください。"
+   },
+   {
+    "speaker": 2,
+    "teks": "男の人はこれからどうしますか。"
+   }
+  ],
+  "pilihan": [
+   "パスポートを見せる",
+   "鍵を探しに行く",
+   "部屋に戻る",
+   "お金を払う"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Untuk dibuatkan kunci baru, ia diminta menunjukkan paspor."
+ },
+ {
+  "level": "n4",
+  "id": "148",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "駅の駐輪場の前で、放送が流れています。自転車は何時までに出さなければなりませんか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "この駐輪場は、夜十一時に閉まります。十一時までに、自転車を出してください。閉まったあとは、朝五時まで入れません。"
+   },
+   {
+    "speaker": 21,
+    "teks": "自転車は何時までに出さなければなりませんか。"
+   }
+  ],
+  "pilihan": [
+   "十時",
+   "十一時",
+   "十二時",
+   "五時"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Tempat parkir tutup pukul 23.00, jadi sepeda harus dikeluarkan sebelum itu."
+ },
+ {
+  "level": "n4",
+  "id": "149",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "学校で男の学生と女の学生が話しています。二人は何を勉強しますか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "来週の試験、数学と英語があるね。"
+   },
+   {
+    "speaker": 12,
+    "teks": "英語は得意だから、数学を一緒に勉強しない？"
+   },
+   {
+    "speaker": 8,
+    "teks": "いいよ。図書館でしようか。"
+   },
+   {
+    "speaker": 12,
+    "teks": "うん、六時までならいいよ。"
+   },
+   {
+    "speaker": 2,
+    "teks": "二人は何を勉強しますか。"
+   }
+  ],
+  "pilihan": [
+   "英語",
+   "日本語",
+   "数学",
+   "歴史"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Karena bahasa Inggris sudah dikuasai, mereka belajar matematika bersama di perpustakaan."
+ },
+ {
+  "level": "n4",
+  "id": "150",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "会社で女の人と男の人が話しています。女の人は何で空港へ行きますか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "出張で空港まで行きます。タクシーのほうがいいですか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "空港行きのリムジンバスが駅の前から出ていますよ。安いし、荷物も運べます。"
+   },
+   {
+    "speaker": 14,
+    "teks": "じゃあ、バスで行きます。"
+   },
+   {
+    "speaker": 2,
+    "teks": "女の人は何で空港へ行きますか。"
+   }
+  ],
+  "pilihan": [
+   "バス",
+   "タクシー",
+   "電車",
+   "車"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Bus limusin ke bandara lebih murah dan bisa membawa barang, sehingga ia memilih bus."
+ },
+ {
+  "level": "n4",
+  "id": "151",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "大学で女の学生と男の学生が話しています。男の学生はどうして疲れていますか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "眠そうだね。昨日、遅くまで勉強したの？"
+   },
+   {
+    "speaker": 12,
+    "teks": "ううん、夜中までゲームをしてしまったんだ。"
+   },
+   {
+    "speaker": 8,
+    "teks": "試験の前なのに、だめだよ。"
+   },
+   {
+    "speaker": 12,
+    "teks": "そうだね。今日は早く寝るよ。"
+   },
+   {
+    "speaker": 2,
+    "teks": "男の学生はどうして疲れていますか。"
+   }
+  ],
+  "pilihan": [
+   "勉強したから",
+   "ゲームをしたから",
+   "仕事をしたから",
+   "旅行に行ったから"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Ia main game sampai larut malam (夜中までゲームをしてしまった)."
+ },
+ {
+  "level": "n4",
+  "id": "152",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "学校で先生が放送をしています。佐藤さんは何をしなければなりませんか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "一年二組の佐藤花子さん。お母さんが学校に来ています。すぐに職員室に来てください。"
+   },
+   {
+    "speaker": 21,
+    "teks": "佐藤さんは何をしなければなりませんか。"
+   }
+  ],
+  "pilihan": [
+   "教室で待つ",
+   "家に帰る",
+   "お母さんを呼ぶ",
+   "職員室へ行く"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Ibu Sato datang ke sekolah dan ia diminta segera menuju ruang guru (職員室)."
+ },
+ {
+  "level": "n4",
+  "id": "153",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "レストランで客と店員が話しています。客はどこに座りますか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "二人ですが、席はありますか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "今は満席で、二十分ほどお待ちいただきますが、よろしいですか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "二十分か。ちょっと長いな。外のテラス席は？"
+   },
+   {
+    "speaker": 14,
+    "teks": "テラスなら、すぐご案内できます。"
+   },
+   {
+    "speaker": 2,
+    "teks": "客はどこに座りますか。"
+   }
+  ],
+  "pilihan": [
+   "店の中",
+   "テラス席",
+   "カウンター",
+   "入口の前"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Di dalam penuh, jadi pelanggan memilih tempat duduk teras (テラス席) yang bisa langsung dipakai."
+ },
+ {
+  "level": "n4",
+  "id": "154",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "会社で男の人と女の人が話しています。女の人はいつ引っ越しますか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "引っ越しはいつだっけ？"
+   },
+   {
+    "speaker": 8,
+    "teks": "来月の五日です。今月は荷物を整理しています。"
+   },
+   {
+    "speaker": 11,
+    "teks": "手伝おうか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "大丈夫です。会社の人が手伝ってくれるので。"
+   },
+   {
+    "speaker": 2,
+    "teks": "女の人はいつ引っ越しますか。"
+   }
+  ],
+  "pilihan": [
+   "今月の五日",
+   "今月の末",
+   "来月の十五日",
+   "来月の五日"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Ia pindah rumah pada tanggal 5 bulan depan (来月の五日)."
+ },
+ {
+  "level": "n4",
+  "id": "155",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "銀行の自動音声を聞いています。パスワードを忘れた人はどうしなければなりませんか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "お電話ありがとうございます。口座の残高を知りたい方は一を、パスワードを忘れた方は二を、その他の方は三を押してください。"
+   },
+   {
+    "speaker": 21,
+    "teks": "パスワードを忘れた人はどうしなければなりませんか。"
+   }
+  ],
+  "pilihan": [
+   "一を押す",
+   "三を押す",
+   "二を押す",
+   "電話を切る"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Bagi yang lupa kata sandi diminta menekan angka 2 (二を押してください)."
+ },
+ {
+  "level": "n4",
+  "id": "156",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "家で母と子どもが話しています。夕ごはんは何を食べますか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "夕ごはんは何が食べたい？"
+   },
+   {
+    "speaker": 3,
+    "teks": "ハンバーグ！あ、でも、昨日も肉だったよね。"
+   },
+   {
+    "speaker": 29,
+    "teks": "そうね。じゃあ、今日は魚の料理にしましょう。"
+   },
+   {
+    "speaker": 3,
+    "teks": "うん、お魚でいいよ。"
+   },
+   {
+    "speaker": 2,
+    "teks": "夕ごはんは何を食べますか。"
+   }
+  ],
+  "pilihan": [
+   "魚の料理",
+   "ハンバーグ",
+   "野菜のスープ",
+   "カレー"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Karena kemarin sudah makan daging, hari ini mereka memilih masakan ikan."
+ },
+ {
+  "level": "n4",
+  "id": "157",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "学校で先生と学生が話しています。学生は何をしなければなりませんか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "来週の発表の準備はできましたか。"
+   },
+   {
+    "speaker": 12,
+    "teks": "資料は作りましたが、練習がまだです。"
+   },
+   {
+    "speaker": 29,
+    "teks": "発表は五分ですから、時間を計って、練習しておいてください。"
+   },
+   {
+    "speaker": 12,
+    "teks": "わかりました。"
+   },
+   {
+    "speaker": 2,
+    "teks": "学生は何をしなければなりませんか。"
+   }
+  ],
+  "pilihan": [
+   "時間を計って練習する",
+   "資料を作る",
+   "発表を休む",
+   "資料を短くする"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Materi sudah dibuat; ia perlu berlatih presentasi sambil mengukur waktu (5 menit)."
+ },
+ {
+  "level": "n4",
+  "id": "158",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "空港で男の人と女の人が話しています。男の人は何を探していますか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "すみません、トイレはどこですか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "あそこの階段を降りて、右にありますよ。"
+   },
+   {
+    "speaker": 52,
+    "teks": "ありがとう。それと、コーヒーが飲める店もありますか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "階段の横にあります。"
+   },
+   {
+    "speaker": 2,
+    "teks": "男の人は何を探していますか。"
+   }
+  ],
+  "pilihan": [
+   "切符売り場",
+   "レストラン",
+   "トイレとコーヒーの店",
+   "荷物の預かり所"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Ia menanyakan letak toilet dan kedai tempat minum kopi."
+ },
+ {
+  "level": "n4",
+  "id": "159",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "学校で校長先生が話しています。校長先生は子どもたちに何を言っていますか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "みなさん、明日から夏休みです。毎日、元気に過ごしてください。ただし、川や海に行くときは、必ず大人と一緒に行ってください。"
+   },
+   {
+    "speaker": 21,
+    "teks": "校長先生は子どもたちに何を言っていますか。"
+   }
+  ],
+  "pilihan": [
+   "毎日宿題をすること",
+   "学校に来ること",
+   "川や海へ行かないこと",
+   "大人と一緒に川や海へ行くこと"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Kepala sekolah berpesan agar anak-anak pergi ke sungai atau laut hanya bersama orang dewasa."
+ },
+ {
+  "level": "n4",
+  "id": "160",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "駅で女の人と駅員が話しています。女の人の電車は何時間遅れましたか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "電車が遅れたので、切符のお金を返してもらえますか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "はい、二時間以上遅れた場合は、返せます。"
+   },
+   {
+    "speaker": 8,
+    "teks": "今日は三時間遅れました。"
+   },
+   {
+    "speaker": 11,
+    "teks": "それでは、こちらの紙に名前を書いてください。"
+   },
+   {
+    "speaker": 2,
+    "teks": "女の人の電車は何時間遅れましたか。"
+   }
+  ],
+  "pilihan": [
+   "二時間",
+   "三時間",
+   "一時間",
+   "四時間"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Wanita itu mengatakan keretanya terlambat tiga jam (三時間)."
+ },
+ {
+  "level": "n4",
+  "id": "161",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "家で夫と妻が話しています。二人は何を見ますか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "今日は何を見る？ドラマ？それともニュース？"
+   },
+   {
+    "speaker": 52,
+    "teks": "ニュースは朝、見たよ。ドラマは昨日見たし。"
+   },
+   {
+    "speaker": 29,
+    "teks": "じゃあ、サッカーの試合を見ましょうよ。"
+   },
+   {
+    "speaker": 52,
+    "teks": "いいね。"
+   },
+   {
+    "speaker": 2,
+    "teks": "二人は何を見ますか。"
+   }
+  ],
+  "pilihan": [
+   "ドラマ",
+   "ニュース",
+   "映画",
+   "サッカー"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Berita dan drama sudah ditonton, sehingga mereka menonton pertandingan sepak bola."
+ },
+ {
+  "level": "n4",
+  "id": "162",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "動物園でアナウンスが流れています。午前のペンギンのえさやりは何時からですか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "ペンギンのえさやりは、午前十一時と午後二時の二回です。午後二時のえさやりは、天気が悪い日は行いません。"
+   },
+   {
+    "speaker": 21,
+    "teks": "午前のペンギンのえさやりは何時からですか。"
+   }
+  ],
+  "pilihan": [
+   "午前十時",
+   "午前十一時",
+   "午後二時",
+   "午後三時"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Pemberian makan penguin dua kali, pagi pukul 11.00 dan siang pukul 14.00."
+ },
+ {
+  "level": "n4",
+  "id": "163",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "大学で男の学生と女の学生が話しています。女の学生はなぜ日本語を勉強していますか。"
+   },
+   {
+    "speaker": 12,
+    "teks": "どうして日本語を勉強しているの？"
+   },
+   {
+    "speaker": 8,
+    "teks": "将来、日本の会社で働きたいからなの。"
+   },
+   {
+    "speaker": 12,
+    "teks": "すごいね。日本に行ったことはある？"
+   },
+   {
+    "speaker": 8,
+    "teks": "去年、旅行で行ったよ。"
+   },
+   {
+    "speaker": 2,
+    "teks": "女の学生はなぜ日本語を勉強していますか。"
+   }
+  ],
+  "pilihan": [
+   "日本の会社で働きたいから",
+   "日本人の友達がいるから",
+   "日本が好きな先生がいるから",
+   "試験があるから"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Ia belajar bahasa Jepang karena ingin bekerja di perusahaan Jepang di masa depan."
+ },
+ {
+  "level": "n4",
+  "id": "164",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "会社で上司と男の人が話しています。男の人はいつまでに見積書を出さなければなりませんか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "見積書はもうできたか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "半分できました。あと二日ほどかかります。"
+   },
+   {
+    "speaker": 52,
+    "teks": "金曜日までに送らなければならないから、木曜日までにお願いしたい。"
+   },
+   {
+    "speaker": 11,
+    "teks": "わかりました。"
+   },
+   {
+    "speaker": 2,
+    "teks": "男の人はいつまでに見積書を出さなければなりませんか。"
+   }
+  ],
+  "pilihan": [
+   "火曜日",
+   "水曜日",
+   "木曜日",
+   "金曜日"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Dokumen harus dikirim ke klien paling lambat Jumat, jadi atasan meminta selesai Kamis."
+ },
+ {
+  "level": "n4",
+  "id": "165",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "家で姉と妹が話しています。妹はどの服を着て行きますか。"
+   },
+   {
+    "speaker": 3,
+    "teks": "今日のパーティー、どの服を着て行こうかな。"
+   },
+   {
+    "speaker": 14,
+    "teks": "赤いワンピースはどう？"
+   },
+   {
+    "speaker": 3,
+    "teks": "あれは小さくなっちゃった。"
+   },
+   {
+    "speaker": 14,
+    "teks": "じゃあ、青いスカートに白いシャツはどう？"
+   },
+   {
+    "speaker": 3,
+    "teks": "それにする！"
+   },
+   {
+    "speaker": 2,
+    "teks": "妹はどの服を着て行きますか。"
+   }
+  ],
+  "pilihan": [
+   "赤いワンピース",
+   "青いワンピース",
+   "青いスカートと白いシャツ",
+   "白いスカートと青いシャツ"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Gaun merah sudah kekecilan, jadi ia memakai rok biru dan kemeja putih."
+ },
+ {
+  "level": "n4",
+  "id": "166",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "博物館でガイドが話しています。お客さんはこのあとまずどこへ行きますか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "これで一階の展示は終わりです。次は二階の「古い道具」の部屋を見ます。そのあと、地下の食堂で休みましょう。"
+   },
+   {
+    "speaker": 21,
+    "teks": "お客さんはこのあとまずどこへ行きますか。"
+   }
+  ],
+  "pilihan": [
+   "地下の食堂",
+   "一階の入口",
+   "外の庭",
+   "二階の部屋"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Setelah pameran lantai 1, berikutnya ke ruang 'alat-alat kuno' di lantai 2; kantin baru sesudahnya."
+ },
+ {
+  "level": "n4",
+  "id": "167",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "学校で先生と学生が話しています。学生は何を持って来なければなりませんか。"
+   },
+   {
+    "speaker": 12,
+    "teks": "先生、明日の料理実習には何が必要ですか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "エプロンとタオルを持って来てください。材料は学校で用意します。"
+   },
+   {
+    "speaker": 12,
+    "teks": "包丁は？"
+   },
+   {
+    "speaker": 29,
+    "teks": "包丁も学校にあります。"
+   },
+   {
+    "speaker": 2,
+    "teks": "学生は何を持って来なければなりませんか。"
+   }
+  ],
+  "pilihan": [
+   "エプロンとタオル",
+   "材料",
+   "包丁",
+   "エプロンだけ"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Bahan dan pisau disediakan sekolah; siswa hanya membawa celemek dan handuk."
+ },
+ {
+  "level": "n4",
+  "id": "168",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "会社で男の人と女の人が話しています。男の人はなぜ会議に出られませんか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "会議に出られますか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "すみません、お客さんと会うことになっていて、出られないんです。"
+   },
+   {
+    "speaker": 14,
+    "teks": "そうですか。資料はあとで送りますね。"
+   },
+   {
+    "speaker": 2,
+    "teks": "男の人はなぜ会議に出られませんか。"
+   }
+  ],
+  "pilihan": [
+   "病気だから",
+   "お客さんに会うから",
+   "出張に行くから",
+   "休みだから"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Ia sudah punya janji bertemu klien sehingga tidak bisa ikut rapat."
+ },
+ {
+  "level": "n4",
+  "id": "169",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "空港でアナウンスが流れています。札幌行きの飛行機は何番ゲートから出ますか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "札幌行き二〇三便は、十二番ゲートではなく、二十一番ゲートに変わりました。搭乗は十時からです。"
+   },
+   {
+    "speaker": 21,
+    "teks": "札幌行きの飛行機は何番ゲートから出ますか。"
+   }
+  ],
+  "pilihan": [
+   "十二番ゲート",
+   "二十一番ゲート",
+   "二番ゲート",
+   "十番ゲート"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Gerbang berubah dari 12 menjadi 21 (二十一番ゲート)."
+ },
+ {
+  "level": "n4",
+  "id": "170",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "家で父と息子が話しています。息子は何をしなければなりませんか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "部屋が汚いな。片づけなさい。"
+   },
+   {
+    "speaker": 12,
+    "teks": "今日は友達と約束があるんだ。"
+   },
+   {
+    "speaker": 52,
+    "teks": "約束の前に、五分でいいから、本だけ片づけてくれ。"
+   },
+   {
+    "speaker": 12,
+    "teks": "わかったよ。"
+   },
+   {
+    "speaker": 2,
+    "teks": "息子は何をしなければなりませんか。"
+   }
+  ],
+  "pilihan": [
+   "本を片づける",
+   "友達と会う",
+   "部屋を全部掃除する",
+   "宿題をする"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Sebelum bertemu teman, anak diminta merapikan buku-bukunya selama 5 menit."
+ },
+ {
+  "level": "n4",
+  "id": "171",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "電話で女の人と店の人が話しています。女の人は何時に店に行きますか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "注文した本は届いていますか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "はい、届いています。夜七時まで開いていますよ。"
+   },
+   {
+    "speaker": 8,
+    "teks": "仕事が終わってから行くので、六時半ごろに行きます。"
+   },
+   {
+    "speaker": 14,
+    "teks": "お待ちしています。"
+   },
+   {
+    "speaker": 2,
+    "teks": "女の人は何時に店に行きますか。"
+   }
+  ],
+  "pilihan": [
+   "七時",
+   "五時",
+   "六時半",
+   "七時半"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Toko buka sampai pukul 19.00 dan ia akan datang sekitar pukul 18.30."
+ },
+ {
+  "level": "n4",
+  "id": "172",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "家でおじいさんと孫が話しています。おじいさんは毎朝何をしていますか。"
+   },
+   {
+    "speaker": 12,
+    "teks": "おじいちゃん、庭の花がきれいだね。"
+   },
+   {
+    "speaker": 53,
+    "teks": "ああ、毎朝水をやっているからね。"
+   },
+   {
+    "speaker": 12,
+    "teks": "僕も手伝おうか。"
+   },
+   {
+    "speaker": 53,
+    "teks": "ありがとう。でも、今日はもう終わったよ。"
+   },
+   {
+    "speaker": 2,
+    "teks": "おじいさんは毎朝何をしていますか。"
+   }
+  ],
+  "pilihan": [
+   "散歩",
+   "料理",
+   "掃除",
+   "花に水をやる"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Kakek menyiram bunga di taman setiap pagi."
+ },
+ {
+  "level": "n4",
+  "id": "173",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "学校の留守番電話を聞いています。明日の学校はどうなりますか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "保護者のみなさまにお知らせします。台風のため、明日の学校はお休みです。再開は、あさってです。"
+   },
+   {
+    "speaker": 21,
+    "teks": "明日の学校はどうなりますか。"
+   }
+  ],
+  "pilihan": [
+   "休みになる",
+   "午後から始まる",
+   "短くなる",
+   "いつもどおり始まる"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Karena topan, sekolah besok libur dan dimulai lagi lusa."
+ },
+ {
+  "level": "n4",
+  "id": "174",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "学校で女の学生と男の学生が話しています。男の学生は何を買いますか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "新しいパソコンを買うって言っていたよね。"
+   },
+   {
+    "speaker": 12,
+    "teks": "うん。でも、高いから、中古にしようかなと思っているんだ。"
+   },
+   {
+    "speaker": 8,
+    "teks": "中古もいいけど、すぐ壊れるかもしれないよ。"
+   },
+   {
+    "speaker": 12,
+    "teks": "そうか、じゃあ、バイトをして、新しいのを買うよ。"
+   },
+   {
+    "speaker": 2,
+    "teks": "男の学生は何を買いますか。"
+   }
+  ],
+  "pilihan": [
+   "中古のパソコン",
+   "新しい携帯電話",
+   "新しい車",
+   "新しいパソコン"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Setelah diingatkan barang bekas mudah rusak, ia memutuskan membeli komputer baru dengan uang kerja paruh waktu."
+ },
+ {
+  "level": "n4",
+  "id": "175",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "駅の前で男の人と女の人が話しています。二人はどこで待ち合わせますか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "明日の待ち合わせはどこにする？"
+   },
+   {
+    "speaker": 14,
+    "teks": "駅の北口にしようよ。"
+   },
+   {
+    "speaker": 11,
+    "teks": "北口は工事中で入れないよ。"
+   },
+   {
+    "speaker": 14,
+    "teks": "じゃあ、南口の時計の前にしましょう。"
+   },
+   {
+    "speaker": 2,
+    "teks": "二人はどこで待ち合わせますか。"
+   }
+  ],
+  "pilihan": [
+   "北口",
+   "南口の時計の前",
+   "駅の中",
+   "バス停"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Pintu utara sedang direnovasi, jadi mereka bertemu di depan jam di pintu selatan."
+ },
+ {
+  "level": "n4",
+  "id": "176",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "工場でガイドが話しています。見学者はどうしなければなりませんか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "これから工場の中を見ていただきます。機械には、絶対に触らないでください。また、写真をとるときは、必ず私に聞いてください。"
+   },
+   {
+    "speaker": 21,
+    "teks": "見学者はどうしなければなりませんか。"
+   }
+  ],
+  "pilihan": [
+   "機械を触る",
+   "写真をたくさんとる",
+   "機械に触らない",
+   "ガイドと別れて歩く"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Pengunjung dilarang menyentuh mesin dan harus bertanya dulu sebelum memotret."
+ },
+ {
+  "level": "n4",
+  "id": "177",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "病院で女の人と医者が話しています。女の人はいつ病院に来ますか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "先生、足の怪我はいつ治りますか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "一週間ぐらいで治るでしょう。来週の月曜日に、もう一度来てください。"
+   },
+   {
+    "speaker": 8,
+    "teks": "わかりました。"
+   },
+   {
+    "speaker": 2,
+    "teks": "女の人はいつ病院に来ますか。"
+   }
+  ],
+  "pilihan": [
+   "今日",
+   "明日",
+   "来週の火曜日",
+   "来週の月曜日"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Dokter meminta pasien datang lagi hari Senin minggu depan."
+ },
+ {
+  "level": "n4",
+  "id": "178",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "家で兄と妹が話しています。妹は兄に何をしてほしいですか。"
+   },
+   {
+    "speaker": 3,
+    "teks": "お兄ちゃん、自転車に乗る練習を手伝って。"
+   },
+   {
+    "speaker": 11,
+    "teks": "いいよ。でも、今日は風が強いから、明日にしよう。"
+   },
+   {
+    "speaker": 3,
+    "teks": "うん、わかった。"
+   },
+   {
+    "speaker": 2,
+    "teks": "妹は兄に何をしてほしいですか。"
+   }
+  ],
+  "pilihan": [
+   "自転車を買う",
+   "公園へ行く",
+   "自転車の練習を手伝う",
+   "風を止める"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Adik meminta kakaknya membantu latihan naik sepeda, yang ditunda sampai besok karena angin kencang."
+ },
+ {
+  "level": "n4",
+  "id": "179",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "会社で上司と女の人が話しています。上司は女の人に何を頼みましたか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "昨日の発表、とてもよかったよ。"
+   },
+   {
+    "speaker": 14,
+    "teks": "ありがとうございます。緊張しました。"
+   },
+   {
+    "speaker": 52,
+    "teks": "次の会議でも、お願いしたいんだけど、いいかな。"
+   },
+   {
+    "speaker": 14,
+    "teks": "はい、頑張ります。"
+   },
+   {
+    "speaker": 2,
+    "teks": "上司は女の人に何を頼みましたか。"
+   }
+  ],
+  "pilihan": [
+   "資料を作ること",
+   "次の会議でも発表すること",
+   "会議に出ないこと",
+   "休むこと"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Karena presentasinya bagus, atasan meminta ia presentasi lagi di rapat berikutnya."
+ },
+ {
+  "level": "n4",
+  "id": "180",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "先生が教室で話しています。学生は明日の朝、教室に入ったらまず何をしますか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "明日は、席を変えます。くじを引いて、新しい席を決めましょう。ですから、朝、教室に入ったら、黒板の前に集まってください。"
+   },
+   {
+    "speaker": 21,
+    "teks": "学生は明日の朝、教室に入ったらまず何をしますか。"
+   }
+  ],
+  "pilihan": [
+   "黒板の前に集まる",
+   "席に座る",
+   "掃除をする",
+   "テストを受ける"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Begitu masuk kelas, murid berkumpul di depan papan tulis untuk mengundi tempat duduk."
+ },
+ {
+  "level": "n4",
+  "id": "181",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "ホテルで女の人と受付の人が話しています。受付の人は何時ごろ部屋へ行きますか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "すみません、部屋のエアコンが動かないんですが。"
+   },
+   {
+    "speaker": 11,
+    "teks": "申し訳ありません。すぐに直しに行きます。"
+   },
+   {
+    "speaker": 8,
+    "teks": "今、出かけるので、帰ってからでもいいです。"
+   },
+   {
+    "speaker": 11,
+    "teks": "では、五時ごろ、お部屋に伺います。"
+   },
+   {
+    "speaker": 2,
+    "teks": "受付の人は何時ごろ部屋へ行きますか。"
+   }
+  ],
+  "pilihan": [
+   "三時",
+   "四時",
+   "五時",
+   "六時"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Petugas akan datang memperbaiki AC sekitar pukul 5."
+ },
+ {
+  "level": "n4",
+  "id": "182",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "家で父と息子が話しています。息子は何時に起きますか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "明日は何時に起きるんだ。"
+   },
+   {
+    "speaker": 12,
+    "teks": "部活の試合があるから、五時に起きるよ。"
+   },
+   {
+    "speaker": 52,
+    "teks": "早いな。お母さんにお弁当を作ってもらいなさい。"
+   },
+   {
+    "speaker": 12,
+    "teks": "うん、もう頼んであるよ。"
+   },
+   {
+    "speaker": 2,
+    "teks": "息子は何時に起きますか。"
+   }
+  ],
+  "pilihan": [
+   "四時",
+   "五時",
+   "六時",
+   "七時"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Karena ada pertandingan klub, ia bangun pukul 5."
+ },
+ {
+  "level": "n4",
+  "id": "183",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "デパートでアナウンスが流れています。三階の売り場では、今日何をしていますか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "三階の売り場では、本日、靴のバーゲンセールを行っております。全品、三割引です。午後六時まで行います。"
+   },
+   {
+    "speaker": 21,
+    "teks": "三階の売り場では、今日何をしていますか。"
+   }
+  ],
+  "pilihan": [
+   "かばんのセール",
+   "食べ物のイベント",
+   "服の展示",
+   "靴のバーゲンセール"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Di lantai 3 sedang ada obral sepatu (靴のバーゲンセール) diskon 30% sampai pukul 18.00."
+ },
+ {
+  "level": "n4",
+  "id": "184",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "会社で女の人二人が話しています。二人は何を注文しますか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "お昼のお弁当、何にする？"
+   },
+   {
+    "speaker": 8,
+    "teks": "私はサンドイッチにするわ。"
+   },
+   {
+    "speaker": 14,
+    "teks": "私もそれにしようかな。あ、でもサラダ付きのほうがいいな。"
+   },
+   {
+    "speaker": 8,
+    "teks": "サラダ付きのサンドイッチがあるよ。"
+   },
+   {
+    "speaker": 2,
+    "teks": "二人は何を注文しますか。"
+   }
+  ],
+  "pilihan": [
+   "サラダ付きのサンドイッチ",
+   "サラダ",
+   "おにぎり",
+   "ラーメン"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Keduanya memesan sandwich yang dilengkapi salad."
+ },
+ {
+  "level": "n4",
+  "id": "185",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "ラジオでニュースを聞いています。新しい図書館はどこにできますか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "ニュースです。今日、市は新しい図書館を作ると発表しました。来年の春に、駅の近くにできる予定です。"
+   },
+   {
+    "speaker": 21,
+    "teks": "新しい図書館はどこにできますか。"
+   }
+  ],
+  "pilihan": [
+   "駅の近く",
+   "公園の中",
+   "学校の隣",
+   "市役所の前"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Perpustakaan baru direncanakan dibangun dekat stasiun pada musim semi tahun depan."
+ },
+ {
+  "level": "n4",
+  "id": "186",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "学校で学生と先生が話しています。学生はどこで辞書を借りますか。"
+   },
+   {
+    "speaker": 12,
+    "teks": "先生、辞書を忘れてしまったんですが、貸していただけませんか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "私のは古いから、図書室で借りたほうがいいですよ。"
+   },
+   {
+    "speaker": 12,
+    "teks": "図書室は何時まで開いていますか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "五時までです。"
+   },
+   {
+    "speaker": 2,
+    "teks": "学生はどこで辞書を借りますか。"
+   }
+  ],
+  "pilihan": [
+   "先生の部屋",
+   "図書室",
+   "友達",
+   "本屋"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Guru menyarankan meminjam kamus di ruang perpustakaan (図書室)."
+ },
+ {
+  "level": "n4",
+  "id": "187",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "町内会の人が話しています。今度の土曜日、何を持って来なければなりませんか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "町内会のみなさん、今度の土曜日の朝八時から、公園の掃除をします。軍手とごみ袋は、こちらで用意します。飲み物は自分で持って来てください。"
+   },
+   {
+    "speaker": 21,
+    "teks": "今度の土曜日、何を持って来なければなりませんか。"
+   }
+  ],
+  "pilihan": [
+   "軍手",
+   "ごみ袋",
+   "飲み物",
+   "お弁当"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Sarung tangan dan kantong sampah disediakan; peserta hanya perlu membawa minuman sendiri."
+ },
+ {
+  "level": "n4",
+  "id": "188",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "駅で女の人と男の人が話しています。二人はどの電車に乗りますか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "急行に乗れば、三十分で着くよ。"
+   },
+   {
+    "speaker": 11,
+    "teks": "でも、急行は混んでいるから、各駅停車にしようか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "各駅停車だと一時間かかるよ。"
+   },
+   {
+    "speaker": 11,
+    "teks": "時間がないから、急行にしよう。"
+   },
+   {
+    "speaker": 2,
+    "teks": "二人はどの電車に乗りますか。"
+   }
+  ],
+  "pilihan": [
+   "各駅停車",
+   "特急",
+   "バス",
+   "急行"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Karena kekurangan waktu, mereka memilih kereta ekspres (急行) yang hanya 30 menit."
+ },
+ {
+  "level": "n4",
+  "id": "189",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "学校で女の学生と男の学生が話しています。二人はいつ宿題をしますか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "明日の放課後、一緒に宿題をしない？"
+   },
+   {
+    "speaker": 12,
+    "teks": "明日は部活があるよ。日曜日はどう？"
+   },
+   {
+    "speaker": 8,
+    "teks": "日曜日は家族と出かけるの。"
+   },
+   {
+    "speaker": 12,
+    "teks": "じゃあ、あさっての放課後にしよう。"
+   },
+   {
+    "speaker": 2,
+    "teks": "二人はいつ宿題をしますか。"
+   }
+  ],
+  "pilihan": [
+   "明日の放課後",
+   "日曜日",
+   "あさっての朝",
+   "あさっての放課後"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Besok ada kegiatan klub dan hari Minggu ada acara keluarga, jadi mereka sepakat lusa sepulang sekolah."
+ },
+ {
+  "level": "n4",
+  "id": "190",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "会社の留守番電話を聞いています。この会社は、今日何時に閉まりますか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "お電話ありがとうございます。本日は、年末のため、午後三時で営業を終了いたします。明日からは一月四日までお休みです。"
+   },
+   {
+    "speaker": 21,
+    "teks": "この会社は、今日何時に閉まりますか。"
+   }
+  ],
+  "pilihan": [
+   "午後三時",
+   "午後五時",
+   "午後六時",
+   "午前十一時"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Karena akhir tahun, kantor tutup pukul 15.00 hari ini."
+ },
+ {
+  "level": "n4",
+  "id": "191",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "レストランで男の人と店員が話しています。男の人は何を頼みますか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "辛くない料理はありますか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "こちらのクリームスープとパスタは辛くありません。"
+   },
+   {
+    "speaker": 52,
+    "teks": "パスタは今日はいいです。スープをください。"
+   },
+   {
+    "speaker": 14,
+    "teks": "かしこまりました。"
+   },
+   {
+    "speaker": 2,
+    "teks": "男の人は何を頼みますか。"
+   }
+  ],
+  "pilihan": [
+   "パスタ",
+   "クリームスープ",
+   "辛いカレー",
+   "サラダ"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Ia tidak mau pasta hari ini dan memesan sup krim (クリームスープ)."
+ },
+ {
+  "level": "n4",
+  "id": "192",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "学校で男の学生と女の学生が話しています。女の学生は最後にどこへ行きますか。"
+   },
+   {
+    "speaker": 12,
+    "teks": "今日、授業が終わったら、どこかへ行く？"
+   },
+   {
+    "speaker": 8,
+    "teks": "図書館で本を借りてから、病院へ行くの。"
+   },
+   {
+    "speaker": 12,
+    "teks": "病院？どこか悪いの？"
+   },
+   {
+    "speaker": 8,
+    "teks": "ううん、友達のお見舞いに行くだけ。"
+   },
+   {
+    "speaker": 2,
+    "teks": "女の学生は最後にどこへ行きますか。"
+   }
+  ],
+  "pilihan": [
+   "図書館",
+   "学校",
+   "病院",
+   "駅"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Ia ke perpustakaan dulu lalu ke rumah sakit menjenguk teman; tujuan terakhirnya rumah sakit."
+ },
+ {
+  "level": "n4",
+  "id": "193",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "家で母と父が話しています。二人は何について話していますか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "来月から、電気代が高くなるそうよ。"
+   },
+   {
+    "speaker": 52,
+    "teks": "そうか。じゃあ、エアコンの使いすぎに気をつけなければならないね。"
+   },
+   {
+    "speaker": 29,
+    "teks": "そうね。使わないときは消しましょう。"
+   },
+   {
+    "speaker": 2,
+    "teks": "二人は何について話していますか。"
+   }
+  ],
+  "pilihan": [
+   "旅行の計画",
+   "電気代",
+   "学校のこと",
+   "水道代"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Mereka membicarakan biaya listrik (電気代) yang akan naik bulan depan."
+ },
+ {
+  "level": "n4",
+  "id": "194",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "市民プールでアナウンスが流れています。今日の午後、一般のお客さんはどうなりますか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "市民プールからお知らせです。本日は、午後二時から五時まで、水泳教室のため、一般のお客様は泳げません。ご了承ください。"
+   },
+   {
+    "speaker": 21,
+    "teks": "今日の午後、一般のお客さんはどうなりますか。"
+   }
+  ],
+  "pilihan": [
+   "いつもどおり泳げる",
+   "全日休み",
+   "午後二時から五時まで泳げない",
+   "無料になる"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Pukul 14.00–17.00 ada kelas renang sehingga pengunjung umum tidak bisa berenang."
+ },
+ {
+  "level": "n4",
+  "id": "195",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "美容院で女の人と美容師が話しています。女の人はどうしたいですか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "今日は、どうしますか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "髪を少し切って、色も変えたいんです。"
+   },
+   {
+    "speaker": 14,
+    "teks": "どんな色がいいですか。"
+   },
+   {
+    "speaker": 8,
+    "teks": "明るい茶色にしたいです。"
+   },
+   {
+    "speaker": 2,
+    "teks": "女の人はどうしたいですか。"
+   }
+  ],
+  "pilihan": [
+   "髪を長くしたい",
+   "黒くしたい",
+   "切るだけにしたい",
+   "切って明るい茶色にしたい"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Ia ingin memotong sedikit rambutnya dan mengubah warnanya menjadi cokelat terang."
+ },
+ {
+  "level": "n4",
+  "id": "196",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "会社で部長と男の人が話しています。部長は何時ごろ帰りますか。"
+   },
+   {
+    "speaker": 52,
+    "teks": "今日は何時に帰る？"
+   },
+   {
+    "speaker": 11,
+    "teks": "六時に帰れそうですが、部長は？"
+   },
+   {
+    "speaker": 52,
+    "teks": "私は会議があるから、七時になりそうだ。"
+   },
+   {
+    "speaker": 2,
+    "teks": "部長は何時ごろ帰りますか。"
+   }
+  ],
+  "pilihan": [
+   "七時",
+   "六時",
+   "八時",
+   "五時"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Karena ada rapat, direktur diperkirakan pulang sekitar pukul 7."
+ },
+ {
+  "level": "n4",
+  "id": "197",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "学校で先生が話しています。今日の給食で出る飲み物は何ですか。"
+   },
+   {
+    "speaker": 29,
+    "teks": "今日の給食は、カレーとサラダです。牛乳は出ません。そのかわり、お茶が出ます。"
+   },
+   {
+    "speaker": 21,
+    "teks": "今日の給食で出る飲み物は何ですか。"
+   }
+  ],
+  "pilihan": [
+   "お茶",
+   "牛乳",
+   "ジュース",
+   "水"
+  ],
+  "jawaban_benar": 0,
+  "penjelasan": "Hari ini susu diganti dengan teh (お茶)."
+ },
+ {
+  "level": "n4",
+  "id": "198",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "友達同士が電話で話しています。二人は何時に会いますか。"
+   },
+   {
+    "speaker": 12,
+    "teks": "明日の映画、何時に会う？"
+   },
+   {
+    "speaker": 8,
+    "teks": "映画は十時からだから、九時半に映画館の前で会おう。"
+   },
+   {
+    "speaker": 12,
+    "teks": "ちょっと早いけど、いいよ。"
+   },
+   {
+    "speaker": 8,
+    "teks": "ポップコーンを買う時間もほしいから。"
+   },
+   {
+    "speaker": 2,
+    "teks": "二人は何時に会いますか。"
+   }
+  ],
+  "pilihan": [
+   "九時",
+   "十時",
+   "十時半",
+   "九時半"
+  ],
+  "jawaban_benar": 3,
+  "penjelasan": "Film mulai pukul 10.00 dan mereka bertemu pukul 9.30 agar sempat membeli popcorn."
+ },
+ {
+  "level": "n4",
+  "id": "199",
+  "dialog": [
+   {
+    "speaker": 21,
+    "teks": "駅で駅員が話しています。お客さんはどこで電車を待たなければなりませんか。"
+   },
+   {
+    "speaker": 11,
+    "teks": "黄色い線の内側で、電車をお待ちください。電車が来ますから、危ないので、前に出ないでください。"
+   },
+   {
+    "speaker": 21,
+    "teks": "お客さんはどこで電車を待たなければなりませんか。"
+   }
+  ],
+  "pilihan": [
+   "線の外側",
+   "ホームの端",
+   "黄色い線の内側",
+   "階段の前"
+  ],
+  "jawaban_benar": 2,
+  "penjelasan": "Penumpang harus menunggu di dalam garis kuning (黄色い線の内側) demi keselamatan."
+ },
+ {
+  "level": "n4",
+  "id": "200",
+  "dialog": [
+   {
+    "speaker": 2,
+    "teks": "駅で女の人二人が話しています。二人はこれから何をしますか。"
+   },
+   {
+    "speaker": 14,
+    "teks": "もう帰る？"
+   },
+   {
+    "speaker": 8,
+    "teks": "ううん、駅の前のカフェで少し休んで行きたいな。"
+   },
+   {
+    "speaker": 14,
+    "teks": "いいね。私も喉が渇いたから、何か飲もう。"
+   },
+   {
+    "speaker": 8,
+    "teks": "じゃあ、行こう。"
+   },
+   {
+    "speaker": 2,
+    "teks": "二人はこれから何をしますか。"
+   }
+  ],
+  "pilihan": [
+   "家に帰る",
+   "カフェで休む",
+   "買い物をする",
+   "映画を見る"
+  ],
+  "jawaban_benar": 1,
+  "penjelasan": "Mereka memutuskan beristirahat dan minum di kafe depan stasiun."
+ }
+]
